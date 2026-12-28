@@ -120,6 +120,11 @@ class Refresh(unittest.TestCase):
         offers = group([old, new], CFG, TODAY)[0]["offers"]
         self.assertEqual([(o["code"], o["unconfirmed"]) for o in offers], [("NEW40", False), ("BEEF50", True)])
 
+    def test_every_place_has_a_secure_official_link(self):
+        self.assertEqual([c for c in CFG["chains"] if not CFG["links"].get(c, "").startswith("https://")], [])
+        cards = group([self.deal(chain="KFC"), self.deal(chain="Some New Place")], CFG, TODAY)
+        self.assertEqual({c["chain"]: c["link"] for c in cards}, {"KFC": "https://www.kfc.com/", "Some New Place": None})
+
 
 if __name__ == "__main__":
     unittest.main()

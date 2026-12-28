@@ -1,5 +1,5 @@
 window.DEALS = {
- "updated": "2026-12-28T12:00-05:00",
+ "updated": "2026-12-28T13:26-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
@@ -54,7 +54,7 @@ window.DEALS = {
   {
    "name": "Southern Savers groceries",
    "ok": true,
-   "count": 17,
+   "count": 31,
    "last_good": "2026-12-28",
    "error": null
   }
@@ -64,6 +64,7 @@ window.DEALS = {
    "chain": "Shake Shack",
    "kind": "fast",
    "near": true,
+   "link": "https://shakeshack.com/",
    "offers": [
     {
      "text": "Single ShackBurger: Buy one get one free",
@@ -116,6 +117,7 @@ window.DEALS = {
    "chain": "KFC",
    "kind": "fast",
    "near": true,
+   "link": "https://www.kfc.com/",
    "offers": [
     {
      "text": "Bowl Combos: Buy one get one free",
@@ -165,6 +167,7 @@ window.DEALS = {
    "chain": "McDonald's",
    "kind": "fast",
    "near": true,
+   "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "offers": [
     {
      "text": "$2 Breakfast Sandwiches and Free Medium Fries",
@@ -200,6 +203,7 @@ window.DEALS = {
    "chain": "Sonic",
    "kind": "fast",
    "near": true,
+   "link": "https://www.sonicdrivein.com/deals/",
    "offers": [
     {
      "text": "BOGO Entree and Half-Price Drinks",
@@ -249,6 +253,7 @@ window.DEALS = {
    "chain": "Taco Bell",
    "kind": "fast",
    "near": true,
+   "link": "https://www.tacobell.com/rewards",
    "offers": [
     {
      "text": "$4.99 Quesarito Is Back, Plus Get One Free",
@@ -284,6 +289,7 @@ window.DEALS = {
    "chain": "Wendy's",
    "kind": "fast",
    "near": true,
+   "link": "https://www.wendys.com/offers-coupons",
    "offers": [
     {
      "text": "Wendy's celebrates National Bacon Day with 1¢ Jr. Bacon Cheeseburgers Dec. 30, with purchase",
@@ -336,6 +342,7 @@ window.DEALS = {
    "chain": "Tropical Smoothie",
    "kind": "fast",
    "near": true,
+   "link": "https://www.tropicalsmoothiecafe.com/",
    "offers": [
     {
      "text": "Free Smoothie With Food Through Jan. 3",
@@ -357,6 +364,7 @@ window.DEALS = {
    "chain": "QuickChek",
    "kind": "fast",
    "near": false,
+   "link": "https://quickchek.com/",
    "offers": [
     {
      "text": "Free Drinks Dec. 28-30",
@@ -392,6 +400,7 @@ window.DEALS = {
    "chain": "Cracker Barrel",
    "kind": "sit",
    "near": true,
+   "link": "https://www.crackerbarrel.com/",
    "offers": [
     {
      "text": "Kids Eat Free Dec. 26-30",
@@ -427,6 +436,7 @@ window.DEALS = {
    "chain": "Fogo de Chao",
    "kind": "sit",
    "near": true,
+   "link": "https://fogodechao.com/",
    "offers": [
     {
      "text": "Free Toast On New Year's Eve",
@@ -462,6 +472,7 @@ window.DEALS = {
    "chain": "Carvel",
    "kind": "fast",
    "near": true,
+   "link": "https://www.carvel.com/",
    "offers": [
     {
      "text": "BOGO Sundaes",
@@ -499,6 +510,7 @@ window.DEALS = {
    "chain": "Dunkin'",
    "kind": "fast",
    "near": true,
+   "link": "https://www.dunkindonuts.com/",
    "offers": [
     {
      "text": "Free MUNCHKINS In January",
@@ -520,6 +532,7 @@ window.DEALS = {
    "chain": "Burger King",
    "kind": "fast",
    "near": true,
+   "link": "https://www.bk.com/offers",
    "offers": [
     {
      "text": "Snoopy Free Food Game",
@@ -555,6 +568,7 @@ window.DEALS = {
    "chain": "Fazoli's",
    "kind": "fast",
    "near": true,
+   "link": "https://fazolis.com/",
    "offers": [
     {
      "text": "BOGO Fettuccine Alfredo Dec. 29-Jan. 3",
@@ -590,6 +604,7 @@ window.DEALS = {
    "chain": "Habit Burger",
    "kind": "fast",
    "near": true,
+   "link": "https://www.habitburger.com/",
    "offers": [
     {
      "text": "Free Chicken Sandwich",
@@ -611,6 +626,7 @@ window.DEALS = {
    "chain": "Marco's",
    "kind": "fast",
    "near": true,
+   "link": "https://www.marcos.com/",
    "offers": [
     {
      "text": "BOGO Tuesdays",
@@ -648,6 +664,7 @@ window.DEALS = {
    "chain": "Buffalo Wild Wings",
    "kind": "sit",
    "near": true,
+   "link": "https://www.buffalowildwings.com/",
    "offers": [
     {
      "text": "BOGO Wings",
@@ -685,6 +702,7 @@ window.DEALS = {
    "chain": "Popeyes",
    "kind": "fast",
    "near": true,
+   "link": "https://www.popeyes.com/offers",
    "offers": [
     {
      "text": "Free 6 Pc Wings Mondays",
@@ -736,6 +754,7 @@ window.DEALS = {
    "chain": "Rubio's",
    "kind": "fast",
    "near": false,
+   "link": "https://rubios.com/",
    "offers": [
     {
      "text": "Free Gift Every Visit",
@@ -757,6 +776,7 @@ window.DEALS = {
    "chain": "Wingstop",
    "kind": "fast",
    "near": true,
+   "link": "https://www.wingstop.com/",
    "offers": [
     {
      "text": "BOGO 10-Piece Wings",
@@ -778,6 +798,7 @@ window.DEALS = {
    "chain": "Tijuana Flats",
    "kind": "fast",
    "near": true,
+   "link": "https://www.tijuanaflats.com/",
    "offers": [
     {
      "text": "Free Dessert",
@@ -799,7 +820,204 @@ window.DEALS = {
    "chain": "Publix",
    "kind": "grocery",
    "near": true,
+   "link": "https://www.publix.com/savings/weekly-ad",
    "offers": [
+    {
+     "text": "Marzetti Veggie Dip, Ranch or Dill: $2.49",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Fresh Express Salad Blends, or Salad Kit or Chopped Kits: $2.74",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Panera Bread Salad Dressing, 12 oz: $2.49",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Publix Lean Boneless Pork Loin, Center-Cut: $2.59 per lb",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Margaritaville Shrimp Appetizers, Frozen: $5.99",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Jimmy Dean Bacon, or Greenfield Natural Meat Co. or Hatfield Bacon: $5.99",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Perdue Short Cuts Chicken Strips, or Breaded Chicken Breast Nuggets: $2.49",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Hatfield Pork Loin Tenderloin, or Pork Loin Filet: $4.74",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Queso-Melt Cheese Dip, Original or Jalapeno: $2.49",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Emmi Le Gruyere Cheese, Found in Deli: $4.09",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "La Bonne Vie Triple Creme Brie Cheese, Found in Deli: $4.09",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Planet Oat Oatmilk Creamer, or Oatmilk: $2.24",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Gorton's Shrimp, or Fish Sticks or Portions: $5.44",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "Green Giant Frozen Vegetables, 7 to 16 oz: $2.07",
+     "start": "2027-01-02",
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/publix-weekly-ad-1-2-1-12-or-1-2-1-13/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    },
     {
      "text": "Marzetti Veggie Dip, Ranch or Dill: $2.49",
      "start": "2026-12-26",
@@ -1030,6 +1248,7 @@ window.DEALS = {
    "chain": "Tim Hortons",
    "kind": "fast",
    "near": false,
+   "link": "https://www.timhortons.com/",
    "offers": [
     {
      "text": "$2 Holiday Drinks In The App Through Jan. 3",
@@ -1051,6 +1270,7 @@ window.DEALS = {
    "chain": "Harris Teeter",
    "kind": "grocery",
    "near": true,
+   "link": "https://www.harristeeter.com/weeklyad",
    "offers": [
     {
      "text": "Bubly Sparkling Water 8-Packs Just $2.74",
@@ -1072,6 +1292,7 @@ window.DEALS = {
    "chain": "Chevys",
    "kind": "sit",
    "near": false,
+   "link": "https://www.chevys.com/",
    "offers": [
     {
      "text": "$3 Tacos",
@@ -1107,6 +1328,7 @@ window.DEALS = {
    "chain": "7-Eleven",
    "kind": "fast",
    "near": true,
+   "link": "https://www.7-eleven.com/",
    "offers": [
     {
      "text": "$3 Coffee Deal",
@@ -1142,6 +1364,7 @@ window.DEALS = {
    "chain": "Starbucks",
    "kind": "fast",
    "near": true,
+   "link": "https://www.starbucks.com/",
    "offers": [
     {
      "text": "50% Off A Drink",
@@ -1163,6 +1386,7 @@ window.DEALS = {
    "chain": "Crumbl",
    "kind": "fast",
    "near": true,
+   "link": "https://crumblcookies.com/",
    "offers": [
     {
      "text": "$0.99 Value Menu",
@@ -1184,6 +1408,7 @@ window.DEALS = {
    "chain": "Panda Express",
    "kind": "fast",
    "near": true,
+   "link": "https://www.pandaexpress.com/",
    "offers": [
     {
      "text": "$2.55 Chocolate Rangoons",
@@ -1205,6 +1430,7 @@ window.DEALS = {
    "chain": "Penn Station",
    "kind": "fast",
    "near": true,
+   "link": "https://www.penn-station.com/",
    "offers": [
     {
      "text": "$5.99 Small Subs With 599SUB Through Dec. 31",
@@ -1226,6 +1452,7 @@ window.DEALS = {
    "chain": "Panera",
    "kind": "fast",
    "near": true,
+   "link": "https://www.panerabread.com/",
    "offers": [
     {
      "text": "$5 Sip Club Through Dec. 31",
@@ -1261,6 +1488,7 @@ window.DEALS = {
    "chain": "DoorDash",
    "kind": "delivery",
    "near": true,
+   "link": "https://www.doordash.com/",
    "offers": [
     {
      "text": "40% off $15+ orders",
@@ -1425,6 +1653,7 @@ window.DEALS = {
    "chain": "Baskin-Robbins",
    "kind": "fast",
    "near": true,
+   "link": "https://www.baskinrobbins.com/en/rewards",
    "offers": [
     {
      "text": "31% Off Scoops Dec. 31 For Rewards Members",
@@ -1446,6 +1675,7 @@ window.DEALS = {
    "chain": "McAlister's",
    "kind": "fast",
    "near": true,
+   "link": "https://www.mcalistersdeli.com/",
    "offers": [
     {
      "text": "$4.99 Tea Pass",
@@ -1467,6 +1697,7 @@ window.DEALS = {
    "chain": "Teriyaki Madness",
    "kind": "fast",
    "near": true,
+   "link": "https://teriyakimadness.com/",
    "offers": [
     {
      "text": "20% Off & Double Points Dec. 30-Jan. 1",
@@ -1488,6 +1719,7 @@ window.DEALS = {
    "chain": "Firebirds",
    "kind": "sit",
    "near": true,
+   "link": "https://firebirdsrestaurants.com/",
    "offers": [
     {
      "text": "$7 Martini Mondays",
@@ -1511,6 +1743,7 @@ window.DEALS = {
    "chain": "Moe's",
    "kind": "fast",
    "near": true,
+   "link": "https://www.moes.com/",
    "offers": [
     {
      "text": "$6.99 Moe Monday",
@@ -1534,6 +1767,7 @@ window.DEALS = {
    "chain": "Bonefish Grill",
    "kind": "sit",
    "near": true,
+   "link": "https://www.bonefishgrill.com/",
    "offers": [
     {
      "text": "$7 Bang Wednesday",
@@ -1557,6 +1791,7 @@ window.DEALS = {
    "chain": "Corner Bakery",
    "kind": "fast",
    "near": true,
+   "link": "https://cornerbakerycafe.com/",
    "offers": [
     {
      "text": "$8.99 Choose 2 Through Dec. 31",
@@ -1578,6 +1813,7 @@ window.DEALS = {
    "chain": "Carl's Jr.",
    "kind": "fast",
    "near": false,
+   "link": "https://www.carlsjr.com/",
    "offers": [
     {
      "text": "25% Off Appy Hour",
@@ -1599,6 +1835,7 @@ window.DEALS = {
    "chain": "Domino's",
    "kind": "fast",
    "near": true,
+   "link": "https://www.dominos.com/deals",
    "offers": [
     {
      "text": "Mix & Match Pizza Deals for Any Two for $6.99 each",
@@ -1620,6 +1857,7 @@ window.DEALS = {
    "chain": "Dave & Buster's",
    "kind": "sit",
    "near": true,
+   "link": "https://www.daveandbusters.com/us/en/home",
    "offers": [
     {
      "text": "New Year's Eve Party Tickets From $29.99",
@@ -1641,6 +1879,7 @@ window.DEALS = {
    "chain": "Whole Foods",
    "kind": "grocery",
    "near": true,
+   "link": "https://www.wholefoodsmarket.com/sales-flyer",
    "offers": [
     {
      "text": "$12 Pizza Fridays",
@@ -1678,6 +1917,7 @@ window.DEALS = {
    "chain": "Morton's",
    "kind": "sit",
    "near": true,
+   "link": "https://www.mortons.com/",
    "offers": [
     {
      "text": "$29 Bubbles & Bites All January",
@@ -1699,6 +1939,7 @@ window.DEALS = {
    "chain": "Sullivan's",
    "kind": "sit",
    "near": true,
+   "link": "https://www.sullivanssteakhouse.com/",
    "offers": [
     {
      "text": "$20 Off $75 Online Jan. 1",
@@ -1720,6 +1961,7 @@ window.DEALS = {
    "chain": "Papa Murphy's",
    "kind": "fast",
    "near": true,
+   "link": "https://www.papamurphys.com/order/",
    "offers": [
     {
      "text": "$12.99 Chicken Pesto",
@@ -1755,6 +1997,7 @@ window.DEALS = {
    "chain": "Red Lobster",
    "kind": "sit",
    "near": true,
+   "link": "https://www.redlobster.com/",
    "offers": [
     {
      "text": "Feast Four Me for $13 + dine-in only",
@@ -1776,6 +2019,7 @@ window.DEALS = {
    "chain": "Uber Eats",
    "kind": "delivery",
    "near": true,
+   "link": "https://www.ubereats.com/",
    "offers": [
     {
      "text": "$10 off $20+ first order",

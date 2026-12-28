@@ -6,7 +6,7 @@ A phone-friendly page of current fast food, DoorDash, restaurant and grocery dea
 
 **Every day by itself:** `.github/workflows/refresh.yml` does the same thing on GitHub twice a day and updates the website. It only runs once this folder is on GitHub with Pages turned on.
 
-**Change what shows up:** edit `config.json`. `not_near_me` hides chains, `chains` sorts places into tabs, `skip_codes` blocks bad codes.
+**Change what shows up:** edit `config.json`. `not_near_me` hides chains, `chains` sorts places into tabs, `skip_codes` blocks bad codes, `links` is where each place's "Go to" button leads.
 
 **Check it still works:** `python -m unittest discover tests`
 

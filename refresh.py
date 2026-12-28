@@ -49,7 +49,7 @@ def group(deals, cfg, today):
     """One card per chain, best offer first, repeats across sites merged."""
     chains = {}
     for d in sorted(deals, key=lambda d: -d["score"]):
-        card = chains.setdefault(d["chain"], {"chain": d["chain"], "kind": d["kind"], "near": d["chain"] not in cfg["not_near_me"], "offers": []})
+        card = chains.setdefault(d["chain"], {"chain": d["chain"], "kind": d["kind"], "near": d["chain"] not in cfg["not_near_me"], "link": cfg["links"].get(d["chain"]), "offers": []})
         offer = {k: v for k, v in d.items() if k not in ("chain", "kind")}
         age = (today - date.fromisoformat(d["posted"])).days
         offer["unconfirmed"] = d["kind"] == "delivery" and age > cfg["code_unconfirmed_after_days"]

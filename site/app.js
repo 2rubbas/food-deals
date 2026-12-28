@@ -62,9 +62,18 @@ function toast(text, undo) {
   clearTimeout(toastTimer); toastTimer = setTimeout(() => $("toast").replaceChildren(), 6000);
 }
 
+const safe = url => typeof url === "string" && url.startsWith("https://");
+function outside(cls, text, url) {
+  const a = make("a", cls, text);
+  a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";
+  return a;
+}
+
 function offerRow(place, o, seen, canHide = true) {
   const row = make("div", "offer");
-  row.append(make("h3", "", o.text));
+  const go = [place.link, o.url].find(safe), title = make("h3", "", go ? null : o.text);
+  if (go) title.append(outside("", o.text, go));
+  row.append(title);
   if (o.detail && (o.detail.length < 80 || !seen.has(o.detail))) { seen.add(o.detail); row.append(make("p", "", o.detail)); }
   if (o.unconfirmed) row.append(make("p", "warn", "Old code, last checked " + pretty(o.posted) + ". It may not work."));
   const meta = make("div", "meta"), [text, soon] = when(o);
@@ -75,13 +84,15 @@ function offerRow(place, o, seen, canHide = true) {
     meta.append(b);
   }
   meta.append(make("span", soon ? "when soon" : "when", text));
-  if (o.url.startsWith("https://")) { const a = make("a", "", "Details at " + o.source); a.href = o.url; a.target = "_blank"; a.rel = "noopener noreferrer"; meta.append(a); }
+  const acts = make("div", "acts");
+  if (safe(place.link)) acts.append(outside("go", "Go to " + place.chain, place.link));
+  if (safe(o.url)) acts.append(outside("info", "Details", o.url));
   if (canHide) {
     const h = make("button", "hide", "Hide"); h.type = "button"; h.setAttribute("aria-label", "Hide " + o.text);
     h.onclick = () => { const k = keyOf(place, o); hidden.add(k); save("hidden", hidden); draw(); toast("Deal hidden", () => { hidden.delete(k); save("hidden", hidden); }); };
-    meta.append(h);
+    acts.append(h);
   }
-  row.append(meta);
+  row.append(meta, acts);
   return row;
 }
 
