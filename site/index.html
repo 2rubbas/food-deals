@@ -9,7 +9,7 @@
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <meta name="theme-color" content="#ffc52e">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header>
@@ -21,14 +21,23 @@
 <nav aria-label="Deal type"><div class="wrap" id="tabs"></div></nav>
 <main class="wrap">
   <label class="search"><span class="sr">Search deals</span><input id="q" type="search" placeholder="Search a place or food" autocomplete="off"></label>
+  <div id="filters" role="group" aria-label="Quick filters"></div>
+  <button id="pick" type="button">Can't decide? Pick for me</button>
   <p id="notice" class="notice" hidden></p>
   <div id="list"></div>
   <footer>
     <label><input type="checkbox" id="far"> Include chains that aren't near <span id="area"></span></label>
+    <button id="unhide" class="more" type="button" hidden></button>
     <details><summary>Where these come from</summary><ul id="sources"></ul></details>
     <p>Prices and participation vary by location. Check the app before you order.</p>
   </footer>
 </main>
-<script src="app.js"></script>
+<dialog id="picker" aria-labelledby="pickTitle">
+  <h2 id="pickTitle">Your pick</h2>
+  <div id="picked" aria-live="polite"></div>
+  <div class="row"><button id="again" type="button">Spin again</button><button id="done" type="button">Close</button></div>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="app.js?v=2"></script>
 </body>
 </html>
