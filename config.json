@@ -1,0 +1,30 @@
+{
+  "area": "Raleigh, NC",
+  "timezone": "America/New_York",
+  "max_age_days_without_end_date": {"default": 14, "dealnews": 21, "slickdeals": 14, "delivery": 45, "rss": 7},
+  "code_unconfirmed_after_days": 45,
+  "failed_source_keep_days": 3,
+  "not_near_me": ["QuickChek", "Round Table Pizza", "Chevys", "Wienerschnitzel", "El Pollo Loco", "Carl's Jr.", "La Madeleine", "Tim Hortons", "Rubio's", "Cafe Rio", "D'Angelo", "Stop & Shop", "ShopRite"],
+  "skip_codes": ["NZLUNCH40"],
+  "chains": {
+    "McDonald's": ["fast", "mcdonald"], "Burger King": ["fast"], "Wendy's": ["fast", "wendy"],
+    "Taco Bell": ["fast"], "KFC": ["fast"], "Popeyes": ["fast"], "Chick-fil-A": ["fast"],
+    "Sonic": ["fast", "sonic drive"], "Arby's": ["fast", "arby"], "Subway": ["fast"], "Bojangles": ["fast", "bojangle"],
+    "Cook Out": ["fast"], "Zaxby's": ["fast", "zaxby"], "Raising Cane's": ["fast"], "Hardee's": ["fast", "hardee"],
+    "Dairy Queen": ["fast"], "Five Guys": ["fast"], "Shake Shack": ["fast"], "Whataburger": ["fast"],
+    "Domino's": ["fast", "domino"], "Pizza Hut": ["fast"], "Papa Johns": ["fast", "papa john"], "Little Caesars": ["fast"],
+    "Papa Murphy's": ["fast", "papa murphy"], "Marco's": ["fast", "marco's"], "Jimmy John's": ["fast", "jimmy john"],
+    "Jersey Mike's": ["fast", "jersey mike"], "Firehouse Subs": ["fast"], "Potbelly": ["fast"], "Penn Station": ["fast"],
+    "Chipotle": ["fast"], "QDOBA": ["fast"], "Moe's": ["fast", "moe's", "moe’s"], "Panda Express": ["fast"], "Panera": ["fast"],
+    "Wingstop": ["fast"], "Dunkin'": ["fast", "dunkin"], "Starbucks": ["fast"], "Krispy Kreme": ["fast"], "Crumbl": ["fast"],
+    "Tropical Smoothie": ["fast"], "Smoothie King": ["fast"], "Auntie Anne's": ["fast", "auntie anne"], "Cinnabon": ["fast"],
+    "Baskin-Robbins": ["fast", "baskin"], "Smashburger": ["fast"], "Dave's Hot Chicken": ["fast"], "Church's": ["fast", "church's texas"],
+    "7-Eleven": ["fast", "7-eleven"], "Sheetz": ["fast"], "Wawa": ["fast"], "Culver's": ["fast", "culver"],
+    "Applebee's": ["sit", "applebee"], "Chili's": ["sit", "chili's"], "Olive Garden": ["sit"], "Red Lobster": ["sit"],
+    "Outback": ["sit"], "Texas Roadhouse": ["sit"], "Cracker Barrel": ["sit"], "Denny's": ["sit", "denny"], "IHOP": ["sit"],
+    "Buffalo Wild Wings": ["sit"], "TGI Fridays": ["sit"], "Red Robin": ["sit"], "Waffle House": ["sit"], "Dave & Buster's": ["sit"],
+    "DoorDash": ["delivery", "door dash"], "Uber Eats": ["delivery"], "Grubhub": ["delivery"], "Instacart": ["delivery"],
+    "Harris Teeter": ["grocery"], "Publix": ["grocery"], "Lowes Foods": ["grocery"], "Food Lion": ["grocery"], "Lidl": ["grocery"],
+    "Aldi": ["grocery"], "Whole Foods": ["grocery"], "Trader Joe's": ["grocery", "trader joe"], "Wegmans": ["grocery"], "Sprouts": ["grocery"]
+  }
+}
