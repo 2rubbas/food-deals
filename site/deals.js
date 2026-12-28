@@ -1,5 +1,5 @@
 window.DEALS = {
- "updated": "2026-12-28T11:56-05:00",
+ "updated": "2026-12-28T12:00-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
