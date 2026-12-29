@@ -1,5 +1,5 @@
 window.DEALS = {
- "updated": "2026-12-28T13:27-05:00",
+ "updated": "2026-12-28T20:07-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
@@ -40,7 +40,7 @@ window.DEALS = {
   {
    "name": "Hip2Save",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "last_good": "2026-12-28",
    "error": null
   },
@@ -54,7 +54,7 @@ window.DEALS = {
   {
    "name": "Southern Savers groceries",
    "ok": true,
-   "count": 31,
+   "count": 32,
    "last_good": "2026-12-28",
    "error": null
   }
@@ -302,7 +302,7 @@ window.DEALS = {
      "score": 70,
      "source": "Triangle on the Cheap",
      "url": "https://triangleonthecheap.com/wendys-national-bacon-day/",
-     "posted": "2026-12-27",
+     "posted": "2026-12-28",
      "unconfirmed": false
     },
     {
@@ -817,6 +817,28 @@ window.DEALS = {
    ]
   },
   {
+   "chain": "Subway",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.subway.com/en-us",
+   "offers": [
+    {
+     "text": "FREE Subway Footlong w/ Gift Card Purchase",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Don't miss out on the best Subway coupons and specials!",
+     "app_only": false,
+     "score": 55,
+     "source": "Hip2Save",
+     "url": "https://hip2save.com/deals/subway-coupons/",
+     "posted": "2026-12-28",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
    "chain": "Publix",
    "kind": "grocery",
    "near": true,
@@ -1212,6 +1234,20 @@ window.DEALS = {
      "source": "Southern Savers",
      "url": "https://www.southernsavers.com/publix-weekly-ad-12-26-1-1-2/",
      "posted": "2026-12-21",
+     "unconfirmed": false
+    },
+    {
+     "text": "$1.89 Prego Pasta Sauce",
+     "start": null,
+     "end": "2027-01-01",
+     "weekdays": [],
+     "code": null,
+     "detail": "Pasta sauce is a pantry staple you always want to have on hand! Grab up to five jars of Prego at Publix for just $1.89 each when you use an Ibotta rebate with the B1G1 sale. Publix Prego Deal (ends 1/1): Prego Italian Sauce, or Meat, Alfredo, Margherita, Pizza, or Cheese Sauce, 14 to 67 oz,…",
+     "app_only": false,
+     "score": 50,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/1-29-prego-pasta-sauce-with-kroger-ecoupon/",
+     "posted": "2026-12-28",
      "unconfirmed": false
     },
     {

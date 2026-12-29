@@ -1274,6 +1274,21 @@
   "checked": "2026-12-28",
   "deals": [
    {
+    "chain": "Subway",
+    "kind": "fast",
+    "text": "FREE Subway Footlong w/ Gift Card Purchase",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "Don't miss out on the best Subway coupons and specials!",
+    "app_only": false,
+    "score": 55,
+    "source": "Hip2Save",
+    "url": "https://hip2save.com/deals/subway-coupons/",
+    "posted": "2026-12-28"
+   },
+   {
     "chain": "Taco Bell",
     "kind": "fast",
     "text": "Taco Bell Rewards Members: Score $1 Crunchwrap Supreme on 12/29!",
@@ -1306,7 +1321,7 @@
     "score": 70,
     "source": "Triangle on the Cheap",
     "url": "https://triangleonthecheap.com/wendys-national-bacon-day/",
-    "posted": "2026-12-27"
+    "posted": "2026-12-28"
    }
   ]
  },
@@ -1327,6 +1342,21 @@
     "source": "Southern Savers",
     "url": "https://www.southernsavers.com/lacroix-sparkling-water/",
     "posted": "2026-12-27"
+   },
+   {
+    "chain": "Publix",
+    "kind": "grocery",
+    "text": "$1.89 Prego Pasta Sauce",
+    "start": null,
+    "end": "2027-01-01",
+    "weekdays": [],
+    "code": null,
+    "detail": "Pasta sauce is a pantry staple you always want to have on hand! Grab up to five jars of Prego at Publix for just $1.89 each when you use an Ibotta rebate with the B1G1 sale. Publix Prego Deal (ends 1/1): Prego Italian Sauce, or Meat, Alfredo, Margherita, Pizza, or Cheese Sauce, 14 to 67 oz,…",
+    "app_only": false,
+    "score": 50,
+    "source": "Southern Savers",
+    "url": "https://www.southernsavers.com/1-29-prego-pasta-sauce-with-kroger-ecoupon/",
+    "posted": "2026-12-28"
    },
    {
     "chain": "Publix",
