@@ -1,5 +1,5 @@
 window.DEALS = {
- "updated": "2026-12-29T13:09-05:00",
+ "updated": "2026-12-29T17:43-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
@@ -40,7 +40,7 @@ window.DEALS = {
   {
    "name": "Hip2Save",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "last_good": "2026-12-29",
    "error": null
   },
@@ -562,6 +562,20 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/dunkin-donuts-coupon-dunkin-menu/",
      "posted": "2026-12-26",
+     "unconfirmed": false
+    },
+    {
+     "text": "Dunkin' Rewards Members Get FREE Munchkins on January 8th",
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "weekdays": [],
+     "code": null,
+     "detail": "Dunkin Rewards is free to sign up for and you'll score free coffee and other exclusive promos to save on drinks and treats all year long!",
+     "app_only": true,
+     "score": 60,
+     "source": "Hip2Save",
+     "url": "https://hip2save.com/deals/dunkin-rewards/",
+     "posted": "2026-12-29",
      "unconfirmed": false
     }
    ]
