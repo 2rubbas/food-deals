@@ -1,61 +1,61 @@
 window.DEALS = {
- "updated": "2026-12-28T20:07-05:00",
+ "updated": "2026-12-29T13:09-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
    "name": "EatDrinkDeals",
    "ok": true,
-   "count": 61,
-   "last_good": "2026-12-28",
+   "count": 65,
+   "last_good": "2026-12-29",
    "error": null
   },
   {
    "name": "DealNews restaurants",
    "ok": true,
-   "count": 7,
-   "last_good": "2026-12-28",
+   "count": 9,
+   "last_good": "2026-12-29",
    "error": null
   },
   {
    "name": "DealNews DoorDash",
    "ok": true,
    "count": 10,
-   "last_good": "2026-12-28",
+   "last_good": "2026-12-29",
    "error": null
   },
   {
    "name": "Slickdeals DoorDash",
    "ok": true,
    "count": 2,
-   "last_good": "2026-12-28",
+   "last_good": "2026-12-29",
    "error": null
   },
   {
    "name": "Slickdeals fast food",
    "ok": true,
    "count": 2,
-   "last_good": "2026-12-28",
+   "last_good": "2026-12-29",
    "error": null
   },
   {
    "name": "Hip2Save",
    "ok": true,
    "count": 2,
-   "last_good": "2026-12-28",
+   "last_good": "2026-12-29",
    "error": null
   },
   {
    "name": "Triangle on the Cheap",
    "ok": true,
    "count": 1,
-   "last_good": "2026-12-28",
+   "last_good": "2026-12-29",
    "error": null
   },
   {
    "name": "Southern Savers groceries",
    "ok": true,
    "count": 32,
-   "last_good": "2026-12-28",
+   "last_good": "2026-12-29",
    "error": null
   }
  ],
@@ -145,6 +145,20 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/",
      "posted": "2026-12-27",
+     "unconfirmed": false
+    },
+    {
+     "text": "Large Side for $1 w/ $10 order",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "KFC offers large sides for $1 when you make a purchase of $10 or more. You'll need a Rewards account to get this deal. (It's free to sign up.)",
+     "app_only": true,
+     "score": 45,
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/KFC-Large-Side-for-1-w-10-order/22548667.html?iref=rss-c377",
+     "posted": "2026-12-29",
      "unconfirmed": false
     },
     {
@@ -270,17 +284,19 @@ window.DEALS = {
      "unconfirmed": false
     },
     {
-     "text": "Taco Bell Rewards Members: Score $1 Crunchwrap Supreme on 12/29!",
+     "text": "It's Taco Bell Tuesday! Grab A $1 Crunchwrap Supreme TODAY at 2PM PT In App",
      "start": "2026-12-29",
-     "end": "2026-12-29",
-     "weekdays": [],
+     "end": null,
+     "weekdays": [
+      1
+     ],
      "code": null,
-     "detail": "Taco Tuesday just got even better! On December 29th only, Taco Bell Rewards members can snag a $1 Crunchwrap Supreme through an exclusive Tuesday Drop in the Taco Bell app starting at 5 PM ET (2 PM PT)! This offer is limited to the first 20,000 people nationwide and typically sells out in under 30…",
+     "detail": "Taco Tuesday just got even better! Today, December 29th only, Taco Bell Rewards members can snag a $1 Crunchwrap Supreme through an exclusive Tuesday Drop in the Taco Bell app starting at 5 PM ET (2 PM PT)! This offer is limited to the first 20,000 people nationwide and typically sells out in under 30…",
      "app_only": true,
      "score": 50,
      "source": "Hip2Save",
      "url": "https://hip2save.com/deals/taco-bell-taco-tuesday/",
-     "posted": "2026-12-28",
+     "posted": "2026-12-29",
      "unconfirmed": false
     }
    ]
@@ -334,6 +350,28 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/wendys-coupons-wendys-specials-2/",
      "posted": "2026-12-19",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Papa Murphy's",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.papamurphys.com/order/",
+   "offers": [
+    {
+     "text": "BOGO Pizza Dec. 30-Jan. 4 With Code BOGO",
+     "start": "2026-12-30",
+     "end": "2027-01-04",
+     "weekdays": [],
+     "code": null,
+     "detail": "Papa Murphy's has buy one, get one free pizza online Dec. 30-Jan. 4 with code BOGO, plus a $12.99 Chicken Pesto pizza…",
+     "app_only": false,
+     "score": 60,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
+     "posted": "2026-12-29",
      "unconfirmed": false
     }
    ]
@@ -790,6 +828,20 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/wingstop-coupons-specials/",
      "posted": "2026-12-13",
+     "unconfirmed": false
+    },
+    {
+     "text": "10-Piece Boneless Wings: Free w/ $15 order",
+     "start": null,
+     "end": "2027-01-09",
+     "weekdays": [],
+     "code": null,
+     "detail": "Wingstop orders of $15 or more get a free 10-piece order of boneless wings through January 9. Club Wingstop members can also get 70c boneless wings every Monday and Tuesday.",
+     "app_only": true,
+     "score": 60,
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Wingstop-10-Piece-Boneless-Wings-Free-w-15-order/22548636.html?iref=rss-c377",
+     "posted": "2026-12-29",
      "unconfirmed": false
     }
    ]
@@ -1708,6 +1760,64 @@ window.DEALS = {
    ]
   },
   {
+   "chain": "Del Taco",
+   "kind": "fast",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "$4.99 Double Crunch Pizza",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Del Taco has a new $4.99 Double Crunch Pizza and El Big Boxes from $5.99, plus $2.49 Taco Tuesdays and 20% off your…",
+     "app_only": false,
+     "score": 38,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/del-taco-coupons/",
+     "posted": "2026-12-29",
+     "unconfirmed": false
+    },
+    {
+     "text": "$5.99 El Big Boxes",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Del Taco has a new $4.99 Double Crunch Pizza and El Big Boxes from $5.99, plus $2.49 Taco Tuesdays and 20% off your…",
+     "app_only": false,
+     "score": 38,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/del-taco-coupons/",
+     "posted": "2026-12-29",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Long John Silver's",
+   "kind": "fast",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "$6 Chicken Basket Deal",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Long John Silver's has a new $6 Chicken Basket with a side and hushpuppies, plus Clam Chowder and a free Fish Sandwich…",
+     "app_only": false,
+     "score": 38,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/long-john-silvers-coupon/",
+     "posted": "2026-12-29",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
    "chain": "McAlister's",
    "kind": "fast",
    "near": true,
@@ -1747,6 +1857,28 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/teriyaki-madness-menu-specials-deals/",
      "posted": "2026-12-24",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Ono Hawaiian BBQ",
+   "kind": "fast",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "$7 Aloha Plate With Code Through Jan. 10",
+     "start": null,
+     "end": "2027-01-10",
+     "weekdays": [],
+     "code": "HNY2027",
+     "detail": "Ono Hawaiian BBQ has $7 Aloha Plates with code HNY2027 online and in the app through Jan. 10!",
+     "app_only": true,
+     "score": 33,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/ono-hawaiian-bbq-specials-deals/",
+     "posted": "2026-12-29",
      "unconfirmed": false
     }
    ]
@@ -1994,37 +2126,23 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Papa Murphy's",
+   "chain": "Cicis",
    "kind": "fast",
    "near": true,
-   "link": "https://www.papamurphys.com/order/",
+   "link": null,
    "offers": [
     {
-     "text": "$12.99 Chicken Pesto",
+     "text": "$24.99 Jumanji Adventure Pack",
      "start": null,
      "end": "2027-01-10",
      "weekdays": [],
      "code": null,
-     "detail": "Papa Murphy's has a new $12.99 Chicken Pesto pizza through Jan. 10, plus $13.99 Cheesy Stuffed Crust, $9.99 Papa's…",
+     "detail": "Cicis has a $24.99 Jumanji: Open World Adventure Pack through Jan. 10, plus the $5.99 buffet on Mondays and Tuesdays!",
      "app_only": false,
      "score": 25,
      "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
-     "posted": "2026-12-14",
-     "unconfirmed": false
-    },
-    {
-     "text": "$13.99 Stuffed Crust",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Papa Murphy's has a new $12.99 Chicken Pesto pizza through Jan. 10, plus $13.99 Cheesy Stuffed Crust, $9.99 Papa's…",
-     "app_only": false,
-     "score": 20,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
-     "posted": "2026-12-14",
+     "url": "https://www.eatdrinkdeals.com/cicis-pizza-coupons/",
+     "posted": "2026-12-12",
      "unconfirmed": false
     }
    ]

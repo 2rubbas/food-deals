@@ -1,7 +1,82 @@
 {
  "EatDrinkDeals": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "deals": [
+   {
+    "chain": "Del Taco",
+    "kind": "fast",
+    "text": "$4.99 Double Crunch Pizza",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "Del Taco has a new $4.99 Double Crunch Pizza and El Big Boxes from $5.99, plus $2.49 Taco Tuesdays and 20% off your…",
+    "app_only": false,
+    "score": 38,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/del-taco-coupons/",
+    "posted": "2026-12-29"
+   },
+   {
+    "chain": "Del Taco",
+    "kind": "fast",
+    "text": "$5.99 El Big Boxes",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "Del Taco has a new $4.99 Double Crunch Pizza and El Big Boxes from $5.99, plus $2.49 Taco Tuesdays and 20% off your…",
+    "app_only": false,
+    "score": 38,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/del-taco-coupons/",
+    "posted": "2026-12-29"
+   },
+   {
+    "chain": "Long John Silver's",
+    "kind": "fast",
+    "text": "$6 Chicken Basket Deal",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "Long John Silver's has a new $6 Chicken Basket with a side and hushpuppies, plus Clam Chowder and a free Fish Sandwich…",
+    "app_only": false,
+    "score": 38,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/long-john-silvers-coupon/",
+    "posted": "2026-12-29"
+   },
+   {
+    "chain": "Papa Murphy's",
+    "kind": "fast",
+    "text": "BOGO Pizza Dec. 30-Jan. 4 With Code BOGO",
+    "start": "2026-12-30",
+    "end": "2027-01-04",
+    "weekdays": [],
+    "code": null,
+    "detail": "Papa Murphy's has buy one, get one free pizza online Dec. 30-Jan. 4 with code BOGO, plus a $12.99 Chicken Pesto pizza…",
+    "app_only": false,
+    "score": 60,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
+    "posted": "2026-12-29"
+   },
+   {
+    "chain": "Ono Hawaiian BBQ",
+    "kind": "fast",
+    "text": "$7 Aloha Plate With Code Through Jan. 10",
+    "start": null,
+    "end": "2027-01-10",
+    "weekdays": [],
+    "code": "HNY2027",
+    "detail": "Ono Hawaiian BBQ has $7 Aloha Plates with code HNY2027 online and in the app through Jan. 10!",
+    "app_only": true,
+    "score": 33,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/ono-hawaiian-bbq-specials-deals/",
+    "posted": "2026-12-29"
+   },
    {
     "chain": "Tropical Smoothie",
     "kind": "fast",
@@ -874,36 +949,6 @@
     "posted": "2026-12-16"
    },
    {
-    "chain": "Papa Murphy's",
-    "kind": "fast",
-    "text": "$12.99 Chicken Pesto",
-    "start": null,
-    "end": "2027-01-10",
-    "weekdays": [],
-    "code": null,
-    "detail": "Papa Murphy's has a new $12.99 Chicken Pesto pizza through Jan. 10, plus $13.99 Cheesy Stuffed Crust, $9.99 Papa's…",
-    "app_only": false,
-    "score": 25,
-    "source": "EatDrinkDeals",
-    "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
-    "posted": "2026-12-14"
-   },
-   {
-    "chain": "Papa Murphy's",
-    "kind": "fast",
-    "text": "$13.99 Stuffed Crust",
-    "start": null,
-    "end": null,
-    "weekdays": [],
-    "code": null,
-    "detail": "Papa Murphy's has a new $12.99 Chicken Pesto pizza through Jan. 10, plus $13.99 Cheesy Stuffed Crust, $9.99 Papa's…",
-    "app_only": false,
-    "score": 20,
-    "source": "EatDrinkDeals",
-    "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
-    "posted": "2026-12-14"
-   },
-   {
     "chain": "Wingstop",
     "kind": "fast",
     "text": "BOGO 10-Piece Wings",
@@ -917,6 +962,21 @@
     "source": "EatDrinkDeals",
     "url": "https://www.eatdrinkdeals.com/wingstop-coupons-specials/",
     "posted": "2026-12-13"
+   },
+   {
+    "chain": "Cicis",
+    "kind": "fast",
+    "text": "$24.99 Jumanji Adventure Pack",
+    "start": null,
+    "end": "2027-01-10",
+    "weekdays": [],
+    "code": null,
+    "detail": "Cicis has a $24.99 Jumanji: Open World Adventure Pack through Jan. 10, plus the $5.99 buffet on Mondays and Tuesdays!",
+    "app_only": false,
+    "score": 25,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/cicis-pizza-coupons/",
+    "posted": "2026-12-12"
    },
    {
     "chain": "Corner Bakery",
@@ -936,8 +996,38 @@
   ]
  },
  "DealNews restaurants": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "deals": [
+   {
+    "chain": "KFC",
+    "kind": "fast",
+    "text": "Large Side for $1 w/ $10 order",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "KFC offers large sides for $1 when you make a purchase of $10 or more. You'll need a Rewards account to get this deal. (It's free to sign up.)",
+    "app_only": true,
+    "score": 45,
+    "source": "DealNews",
+    "url": "https://www.dealnews.com/KFC-Large-Side-for-1-w-10-order/22548667.html?iref=rss-c377",
+    "posted": "2026-12-29"
+   },
+   {
+    "chain": "Wingstop",
+    "kind": "fast",
+    "text": "10-Piece Boneless Wings: Free w/ $15 order",
+    "start": null,
+    "end": "2027-01-09",
+    "weekdays": [],
+    "code": null,
+    "detail": "Wingstop orders of $15 or more get a free 10-piece order of boneless wings through January 9. Club Wingstop members can also get 70c boneless wings every Monday and Tuesday.",
+    "app_only": true,
+    "score": 60,
+    "source": "DealNews",
+    "url": "https://www.dealnews.com/Wingstop-10-Piece-Boneless-Wings-Free-w-15-order/22548636.html?iref=rss-c377",
+    "posted": "2026-12-29"
+   },
    {
     "chain": "Popeyes",
     "kind": "fast",
@@ -999,21 +1089,6 @@
     "posted": "2026-12-15"
    },
    {
-    "chain": "Red Lobster",
-    "kind": "sit",
-    "text": "Feast Four Me for $13 + dine-in only",
-    "start": null,
-    "end": null,
-    "weekdays": [],
-    "code": null,
-    "detail": "Red Lobster's new Feast Four Me meal costs $13 and includes Cheddar Bay Biscuits, two shrimp flavors, a side, and a Brownie à la Mode, available for dine-in at participating locations.",
-    "app_only": false,
-    "score": 20,
-    "source": "DealNews",
-    "url": "https://www.dealnews.com/Red-Lobster-Feast-Four-Me-for-13-dine-in-only/22481720.html?iref=rss-c377",
-    "posted": "2026-12-09"
-   },
-   {
     "chain": "Uber Eats",
     "kind": "delivery",
     "text": "$10 off $20+ first order",
@@ -1027,6 +1102,21 @@
     "source": "DealNews",
     "url": "https://www.dealnews.com/Uber-Eats-December-2026-Promo-Code-for-10-off-20-first-order/22465022.html?iref=rss-c377",
     "posted": "2026-12-04"
+   },
+   {
+    "chain": "Red Lobster",
+    "kind": "sit",
+    "text": "Feast Four Me for $13 + dine-in only",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "Red Lobster's new Feast Four Me meal costs $13 and includes Cheddar Bay Biscuits, two shrimp flavors, a side, and a Brownie à la Mode, available for dine-in at participating locations.",
+    "app_only": false,
+    "score": 20,
+    "source": "DealNews",
+    "url": "https://www.dealnews.com/Red-Lobster-Feast-Four-Me-for-13-dine-in-only/22481720.html?iref=rss-c377",
+    "posted": "2026-12-09"
    },
    {
     "chain": "Wendy's",
@@ -1046,7 +1136,7 @@
   ]
  },
  "DealNews DoorDash": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "deals": [
    {
     "chain": "DoorDash",
@@ -1201,7 +1291,7 @@
   ]
  },
  "Slickdeals DoorDash": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "deals": [
    {
     "chain": "DoorDash",
@@ -1236,7 +1326,7 @@
   ]
  },
  "Slickdeals fast food": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "deals": [
    {
     "chain": "McDonald's",
@@ -1271,8 +1361,25 @@
   ]
  },
  "Hip2Save": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "deals": [
+   {
+    "chain": "Taco Bell",
+    "kind": "fast",
+    "text": "It's Taco Bell Tuesday! Grab A $1 Crunchwrap Supreme TODAY at 2PM PT In App",
+    "start": "2026-12-29",
+    "end": null,
+    "weekdays": [
+     1
+    ],
+    "code": null,
+    "detail": "Taco Tuesday just got even better! Today, December 29th only, Taco Bell Rewards members can snag a $1 Crunchwrap Supreme through an exclusive Tuesday Drop in the Taco Bell app starting at 5 PM ET (2 PM PT)! This offer is limited to the first 20,000 people nationwide and typically sells out in under 30…",
+    "app_only": true,
+    "score": 50,
+    "source": "Hip2Save",
+    "url": "https://hip2save.com/deals/taco-bell-taco-tuesday/",
+    "posted": "2026-12-29"
+   },
    {
     "chain": "Subway",
     "kind": "fast",
@@ -1287,26 +1394,11 @@
     "source": "Hip2Save",
     "url": "https://hip2save.com/deals/subway-coupons/",
     "posted": "2026-12-28"
-   },
-   {
-    "chain": "Taco Bell",
-    "kind": "fast",
-    "text": "Taco Bell Rewards Members: Score $1 Crunchwrap Supreme on 12/29!",
-    "start": "2026-12-29",
-    "end": "2026-12-29",
-    "weekdays": [],
-    "code": null,
-    "detail": "Taco Tuesday just got even better! On December 29th only, Taco Bell Rewards members can snag a $1 Crunchwrap Supreme through an exclusive Tuesday Drop in the Taco Bell app starting at 5 PM ET (2 PM PT)! This offer is limited to the first 20,000 people nationwide and typically sells out in under 30…",
-    "app_only": true,
-    "score": 50,
-    "source": "Hip2Save",
-    "url": "https://hip2save.com/deals/taco-bell-taco-tuesday/",
-    "posted": "2026-12-28"
    }
   ]
  },
  "Triangle on the Cheap": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "deals": [
    {
     "chain": "Wendy's",
@@ -1326,7 +1418,7 @@
   ]
  },
  "Southern Savers groceries": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "deals": [
    {
     "chain": "Harris Teeter",
