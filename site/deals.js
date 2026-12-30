@@ -1,5 +1,5 @@
 window.DEALS = {
- "updated": "2026-12-30T12:46-05:00",
+ "updated": "2026-12-30T17:50-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
@@ -54,7 +54,7 @@ window.DEALS = {
   {
    "name": "Southern Savers groceries",
    "ok": true,
-   "count": 46,
+   "count": 49,
    "last_good": "2026-12-30",
    "error": null
   }
@@ -1236,6 +1236,20 @@ window.DEALS = {
      "unconfirmed": false
     },
     {
+     "text": "$3.33 Red Baron Frozen Pizza",
+     "start": null,
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Head into Publix or Harris Teeter this week and score Red Baron Frozen Pizza for as low as $3.33! The Harris Teeter deal runs through 1/5, and the Publix deal will end on 1/12. Red Baron Pizza Deals: Publix – Red Baron Pizza, Excluding Stuffed Crust, 14.87 to 23.45 oz box, B1G1 at $7.79 ($3.89)…",
+     "app_only": false,
+     "score": 43,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/2-99-red-baron-frozen-pizzas-with-kroger-ecoupon/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
      "text": "Velveeta Shells or Kraft Deluxe Gluten Free Dinners, 12 oz.: $3.24",
      "start": "2026-12-30",
      "end": "2027-01-05",
@@ -1717,6 +1731,34 @@ window.DEALS = {
      "source": "Southern Savers",
      "url": "https://www.southernsavers.com/33%c2%a2-silk-almondmilk-at-publix/",
      "posted": "2026-12-26",
+     "unconfirmed": false
+    },
+    {
+     "text": "$3.24 Haagen-Dazs Ice Cream Pints",
+     "start": null,
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Are you a Haagen-Dazs ice cream fan? Get big savings on ice cream pints this week at Kroger and Publix. Score them for as low as $3.24. The Kroger deal will run through 1/5, and the Publix deal ends on 1/12. Haagen-Dazs Deals: Publix – Haagen-Dazs Ice Cream, or Blue Bunny Mini Swirls Frozen Dairy…",
+     "app_only": false,
+     "score": 43,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/79%c2%a2-haagen-dazs-yogurt-cups-kroger-mega-deal/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "$3.33 Red Baron Frozen Pizza",
+     "start": null,
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Head into Publix or Harris Teeter this week and score Red Baron Frozen Pizza for as low as $3.33! The Harris Teeter deal runs through 1/5, and the Publix deal will end on 1/12. Red Baron Pizza Deals: Publix – Red Baron Pizza, Excluding Stuffed Crust, 14.87 to 23.45 oz box, B1G1 at $7.79 ($3.89)…",
+     "app_only": false,
+     "score": 43,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/2-99-red-baron-frozen-pizzas-with-kroger-ecoupon/",
+     "posted": "2026-12-30",
      "unconfirmed": false
     },
     {
