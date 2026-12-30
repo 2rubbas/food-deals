@@ -1,61 +1,61 @@
 window.DEALS = {
- "updated": "2026-12-29T17:43-05:00",
+ "updated": "2026-12-30T12:46-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
    "name": "EatDrinkDeals",
    "ok": true,
-   "count": 65,
-   "last_good": "2026-12-29",
+   "count": 78,
+   "last_good": "2026-12-30",
    "error": null
   },
   {
    "name": "DealNews restaurants",
    "ok": true,
-   "count": 9,
-   "last_good": "2026-12-29",
+   "count": 10,
+   "last_good": "2026-12-30",
    "error": null
   },
   {
    "name": "DealNews DoorDash",
    "ok": true,
    "count": 10,
-   "last_good": "2026-12-29",
+   "last_good": "2026-12-30",
    "error": null
   },
   {
    "name": "Slickdeals DoorDash",
    "ok": true,
    "count": 2,
-   "last_good": "2026-12-29",
+   "last_good": "2026-12-30",
    "error": null
   },
   {
    "name": "Slickdeals fast food",
    "ok": true,
    "count": 2,
-   "last_good": "2026-12-29",
+   "last_good": "2026-12-30",
    "error": null
   },
   {
    "name": "Hip2Save",
    "ok": true,
-   "count": 3,
-   "last_good": "2026-12-29",
+   "count": 8,
+   "last_good": "2026-12-30",
    "error": null
   },
   {
    "name": "Triangle on the Cheap",
    "ok": true,
    "count": 1,
-   "last_good": "2026-12-29",
+   "last_good": "2026-12-30",
    "error": null
   },
   {
    "name": "Southern Savers groceries",
    "ok": true,
-   "count": 32,
-   "last_good": "2026-12-29",
+   "count": 46,
+   "last_good": "2026-12-30",
    "error": null
   }
  ],
@@ -308,6 +308,20 @@ window.DEALS = {
    "link": "https://www.wendys.com/offers-coupons",
    "offers": [
     {
+     "text": "TODAY ONLY! Wendy's Jr. Bacon Cheeseburger Just 1¢ w/ Purchase",
+     "start": "2026-12-30",
+     "end": "2026-12-30",
+     "weekdays": [],
+     "code": null,
+     "detail": "Wendy's deals and specials are always popping up! To take advantage of their best and most current deals, download the free Wendy's App.",
+     "app_only": true,
+     "score": 70,
+     "source": "Hip2Save",
+     "url": "https://hip2save.com/deals/wendys-specials/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
      "text": "Wendy's celebrates National Bacon Day with 1¢ Jr. Bacon Cheeseburgers Dec. 30, with purchase",
      "start": "2026-12-30",
      "end": "2026-12-30",
@@ -318,7 +332,7 @@ window.DEALS = {
      "score": 70,
      "source": "Triangle on the Cheap",
      "url": "https://triangleonthecheap.com/wendys-national-bacon-day/",
-     "posted": "2026-12-28",
+     "posted": "2026-12-29",
      "unconfirmed": false
     },
     {
@@ -351,27 +365,145 @@ window.DEALS = {
      "url": "https://www.eatdrinkdeals.com/wendys-coupons-wendys-specials-2/",
      "posted": "2026-12-19",
      "unconfirmed": false
+    },
+    {
+     "text": "Jr. Bacon Cheeseburger: 1 cent w/ purchase",
+     "start": "2026-12-30",
+     "end": "2026-12-30",
+     "weekdays": [],
+     "code": null,
+     "detail": "Today only, Wendy's Rewards members can get a Wendy's Jr. Bacon Cheeseburger for 1 cent with a purchase via the app. (Not a member? It's free to join.)",
+     "app_only": true,
+     "score": 25,
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Wendys-Jr-Bacon-Cheeseburger-1-cent-w-purchase/22550880.html?iref=rss-c377",
+     "posted": "2026-12-30",
+     "unconfirmed": false
     }
    ]
   },
   {
-   "chain": "Papa Murphy's",
+   "chain": "Circle K",
    "kind": "fast",
    "near": true,
-   "link": "https://www.papamurphys.com/order/",
+   "link": null,
    "offers": [
     {
-     "text": "BOGO Pizza Dec. 30-Jan. 4 With Code BOGO",
-     "start": "2026-12-30",
-     "end": "2027-01-04",
+     "text": "25¢ Off Gas",
+     "start": null,
+     "end": null,
      "weekdays": [],
      "code": null,
-     "detail": "Papa Murphy's has buy one, get one free pizza online Dec. 30-Jan. 4 with code BOGO, plus a $12.99 Chicken Pesto pizza…",
+     "detail": "Circle K has free coffee every Monday in January for Inner Circle members, plus 25¢ off per gallon on your first five…",
+     "app_only": true,
+     "score": 65,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/roo-cups-refillable/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Free Coffee Mondays In January",
+     "start": "2027-01-01",
+     "end": "2027-01-31",
+     "weekdays": [
+      0
+     ],
+     "code": null,
+     "detail": "Circle K has free coffee every Monday in January for Inner Circle members, plus 25¢ off per gallon on your first five…",
+     "app_only": true,
+     "score": 60,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/roo-cups-refillable/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Wingstop",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.wingstop.com/",
+   "offers": [
+    {
+     "text": "10 Free Wings With $15",
+     "start": null,
+     "end": "2027-01-09",
+     "weekdays": [],
+     "code": null,
+     "detail": "Wingstop has 10 free boneless wings with a $15 order through Jan. 9, plus 30 wings for $30 on Thursdays and Sundays and…",
      "app_only": false,
      "score": 60,
      "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
-     "posted": "2026-12-29",
+     "url": "https://www.eatdrinkdeals.com/wingstop-coupons-specials/",
+     "posted": "2026-12-30",
+     "unconfirmed": false,
+     "also": [
+      "DealNews"
+     ]
+    },
+    {
+     "text": "30 Wings For $30",
+     "start": null,
+     "end": null,
+     "weekdays": [
+      3,
+      6
+     ],
+     "code": null,
+     "detail": "Wingstop has 10 free boneless wings with a $15 order through Jan. 9, plus 30 wings for $30 on Thursdays and Sundays and…",
+     "app_only": false,
+     "score": 25,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/wingstop-coupons-specials/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Paris Baguette",
+   "kind": "sit",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "Free Croissant Jan. 30",
+     "start": "2027-01-30",
+     "end": "2027-01-30",
+     "weekdays": [],
+     "code": null,
+     "detail": "Paris Baguette brings back its Cookie Butter menu Jan. 4, plus a free croissant with any purchase Jan. 30 and a free…",
+     "app_only": false,
+     "score": 60,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/paris-baguette-promo-codes-coupons-free-beverage/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Scooter's",
+   "kind": "sit",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "Free Charms On January Mondays",
+     "start": null,
+     "end": null,
+     "weekdays": [
+      0
+     ],
+     "code": null,
+     "detail": "Scooter's Coffee has two free charms when you buy two drinks on Mondays in January, plus new protein drinks, a free…",
+     "app_only": false,
+     "score": 60,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/scooters-coffee-coupons-deals/",
+     "posted": "2026-12-30",
      "unconfirmed": false
     }
    ]
@@ -466,7 +598,10 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/cracker-barrel-specials-menu/",
      "posted": "2026-12-27",
-     "unconfirmed": false
+     "unconfirmed": false,
+     "also": [
+      "Hip2Save"
+     ]
     }
    ]
   },
@@ -653,28 +788,6 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Habit Burger",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.habitburger.com/",
-   "offers": [
-    {
-     "text": "Free Chicken Sandwich",
-     "start": null,
-     "end": "2026-12-29",
-     "weekdays": [],
-     "code": null,
-     "detail": "Habit Burger & Grill has a free Grilled Chicken Sandwich with an $8 order good through Dec. 29 and more deals.",
-     "app_only": false,
-     "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/habit-burger-grill-specials/",
-     "posted": "2026-12-22",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
    "chain": "Marco's",
    "kind": "fast",
    "near": true,
@@ -825,37 +938,109 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Wingstop",
+   "chain": "Starbucks",
    "kind": "fast",
    "near": true,
-   "link": "https://www.wingstop.com/",
+   "link": "https://www.starbucks.com/",
    "offers": [
     {
-     "text": "BOGO 10-Piece Wings",
+     "text": "Last Chance to Win FREE Starbucks for a Year (Ends 12/31)",
      "start": null,
      "end": "2026-12-31",
      "weekdays": [],
      "code": null,
-     "detail": "Club Wingstop members can unlock BOGO 10-piece wings with two $10 orders by Dec. 31, plus 30 wings for $30 on Thursdays…",
+     "detail": "Looking for the lastest Starbucks Game to play? We have all the info and we're sharing the perks on why you need to be a Starbucks Rewards member!",
      "app_only": true,
      "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/wingstop-coupons-specials/",
-     "posted": "2026-12-13",
+     "source": "Hip2Save",
+     "url": "https://hip2save.com/deals/starbucks-game/",
+     "posted": "2026-12-30",
      "unconfirmed": false
     },
     {
-     "text": "10-Piece Boneless Wings: Free w/ $15 order",
+     "text": "50% Off A Drink",
      "start": null,
-     "end": "2027-01-09",
+     "end": null,
      "weekdays": [],
      "code": null,
-     "detail": "Wingstop orders of $15 or more get a free 10-piece order of boneless wings through January 9. Club Wingstop members can also get 70c boneless wings every Monday and Tuesday.",
+     "detail": "Starbucks has a new Merry Berry Frappuccino for a limited time, plus 50% off a drink for new Rewards members and $2 off…",
      "app_only": true,
-     "score": 60,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Wingstop-10-Piece-Boneless-Wings-Free-w-15-order/22548636.html?iref=rss-c377",
-     "posted": "2026-12-29",
+     "score": 45,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/starbucks-happy-hour/",
+     "posted": "2026-12-26",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Cowboy Chicken",
+   "kind": "sit",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "Kids Free",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Cowboy Chicken Rewards members get $2 off a Bolero Bowl and a $10 reward for trying three, plus Kids Eat Free on…",
+     "app_only": true,
+     "score": 55,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/cowboy-chicken-deals-specials/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "$10 Reward",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Cowboy Chicken Rewards members get $2 off a Bolero Bowl and a $10 reward for trying three, plus Kids Eat Free on…",
+     "app_only": true,
+     "score": 28,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/cowboy-chicken-deals-specials/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "$2 Off Bolero Bowls",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Cowboy Chicken Rewards members get $2 off a Bolero Bowl and a $10 reward for trying three, plus Kids Eat Free on…",
+     "app_only": true,
+     "score": 20,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/cowboy-chicken-deals-specials/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Caribou Coffee",
+   "kind": "fast",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "Free Drink",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Caribou Coffee has new Protein Lattes and Egg White Bites starting Dec. 31, plus a free medium drink after your first…",
+     "app_only": false,
+     "score": 55,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/caribou-special/",
+     "posted": "2026-12-30",
      "unconfirmed": false
     }
    ]
@@ -900,6 +1085,210 @@ window.DEALS = {
      "source": "Hip2Save",
      "url": "https://hip2save.com/deals/subway-coupons/",
      "posted": "2026-12-28",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Harris Teeter",
+   "kind": "grocery",
+   "near": true,
+   "link": "https://www.harristeeter.com/weeklyad",
+   "offers": [
+    {
+     "text": "Classico Alfredo or Pasta Sauce, 15-24 oz: $1.99",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Tree Top Applesauce Pouches, 12 ct.: $4.74",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "TreeTop Apple Juice, 64 oz: $2.24",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Hormel Bacon, 12 – 16 oz.: $5.49",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Harris Teeter Chunk Cheese or HT Traders Cracker Cut Cheese, 7-8 oz: $2.29",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Annie's Natural Mac & Cheese, 6 oz.: $1.39",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Alouette Cheese Spreads: $3.99",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Actual Veggies Dino Nuggets, Fries or Veggie Burgers: $3.49",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 52,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Harris Teeter Shredded Cheese, 6 – 8 oz.: $1.43",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy Two Get Three free. Price shown is for each.",
+     "app_only": false,
+     "score": 44,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Simple Truth Organic Chicken Broth, 32 oz: $1.24",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy Two Get Two free. Price shown is for each.",
+     "app_only": false,
+     "score": 44,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Velveeta Shells or Kraft Deluxe Gluten Free Dinners, 12 oz.: $3.24",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 40,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Cheez-It Multipacks, 6,7 – 12.1 OZ.: $3.99",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 40,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Swanson Canned Broth, 14.5 oz.: $1.99",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 40,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Campbell's Condensed Soup, 10.5 oz.: $1.39",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Buy one, get one free. Price shown is for each.",
+     "app_only": false,
+     "score": 40,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/harris-teeter-weekly-ad-12-30-1-5/",
+     "posted": "2026-12-30",
      "unconfirmed": false
     }
    ]
@@ -1331,6 +1720,20 @@ window.DEALS = {
      "unconfirmed": false
     },
     {
+     "text": "Score $3.50 Tate's Bake Shop Cookies",
+     "start": null,
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Stack an Ibotta rebate and an eCoupon with the new sale at Publix to save on Tate's Bake Shop Cookies! Pick up cookies for just $3.50 with this easy deal. Publix Tate's Bake Shop Deal (ends 1/12): Tate's Bakeshop Cookies, $5 -.50/1 Tate's Bake Shop Cookies, select 5.2 – 8 oz, limit 5, Ibotta mobile…",
+     "app_only": false,
+     "score": 43,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/2-49-tates-bake-shop-cookies-cookie-bark/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
      "text": "Tyson Frozen Chicken Savings",
      "start": null,
      "end": "2027-01-01",
@@ -1369,23 +1772,51 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Harris Teeter",
-   "kind": "grocery",
+   "chain": "Smashburger",
+   "kind": "fast",
    "near": true,
-   "link": "https://www.harristeeter.com/weeklyad",
+   "link": "https://smashburger.com/",
    "offers": [
     {
-     "text": "Bubly Sparkling Water 8-Packs Just $2.74",
+     "text": "BOGO 50%",
      "start": null,
-     "end": "2026-12-29",
+     "end": null,
      "weekdays": [],
      "code": null,
-     "detail": "Are you a fan of sparkling water? Grab an easy deal at Harris Teeter this week. Bubly on sale B2G2 free, and you can add in a printable coupon to score 8-packs for just $2.74 each! Harris Teeter Bubly Sparkling Water Deal (ends 12/29): Bubly Sparkling Water, 8 pk. 12 oz, B2G2 at $6.99 -$3/4…",
-     "app_only": false,
-     "score": 50,
-     "source": "Southern Savers",
-     "url": "https://www.southernsavers.com/lacroix-sparkling-water/",
-     "posted": "2026-12-27",
+     "detail": "Smashburger Rewards members get a $10 reward when they spend $25 through Dec. 31, plus BOGO 50% off entrees on weekday…",
+     "app_only": true,
+     "score": 45,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Get $10 Through Dec. 31",
+     "start": null,
+     "end": "2026-12-31",
+     "weekdays": [],
+     "code": null,
+     "detail": "Smashburger Rewards members get a $10 reward when they spend $25 through Dec. 31, plus BOGO 50% off entrees on weekday…",
+     "app_only": true,
+     "score": 33,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "Spend $25",
+     "start": null,
+     "end": "2026-12-31",
+     "weekdays": [],
+     "code": null,
+     "detail": "Smashburger Rewards members get a $10 reward when they spend $25 through Dec. 31, plus BOGO 50% off entrees on weekday…",
+     "app_only": true,
+     "score": 25,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/",
+     "posted": "2026-12-30",
      "unconfirmed": false
     }
    ]
@@ -1457,28 +1888,6 @@ window.DEALS = {
      "score": 25,
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/7-11-deals-7-eleven-specials/",
-     "posted": "2026-12-26",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Starbucks",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.starbucks.com/",
-   "offers": [
-    {
-     "text": "50% Off A Drink",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Starbucks has a new Merry Berry Frappuccino for a limited time, plus 50% off a drink for new Rewards members and $2 off…",
-     "app_only": true,
-     "score": 45,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/starbucks-happy-hour/",
      "posted": "2026-12-26",
      "unconfirmed": false
     }
@@ -2036,6 +2445,67 @@ window.DEALS = {
    ]
   },
   {
+   "chain": "Krispy Kreme",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.krispykreme.com/offers",
+   "offers": [
+    {
+     "text": "2 Dozen Doughnuts For $20.27 Through Jan. 1",
+     "start": null,
+     "end": "2027-01-01",
+     "weekdays": [],
+     "code": null,
+     "detail": "Krispy Kreme has two dozen doughnuts for $20.27 through Jan. 1, plus a new Biscoff cinnamon roll and a $5 bonus with…",
+     "app_only": false,
+     "score": 25,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/krispy-kreme-donuts-special/",
+     "posted": "2026-12-30",
+     "unconfirmed": false,
+     "also": [
+      "Hip2Save"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "Papa Murphy's",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.papamurphys.com/order/",
+   "offers": [
+    {
+     "text": "$12.99 Chicken Pesto",
+     "start": null,
+     "end": "2027-01-10",
+     "weekdays": [],
+     "code": null,
+     "detail": "Papa Murphy's has a $12.99 Chicken Pesto pizza through Jan. 10, plus $13.99 Cheesy Stuffed Crust, $9.99 Papa's Picks…",
+     "app_only": false,
+     "score": 25,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    },
+    {
+     "text": "$13.99 Stuffed Crust",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Papa Murphy's has a $12.99 Chicken Pesto pizza through Jan. 10, plus $13.99 Cheesy Stuffed Crust, $9.99 Papa's Picks…",
+     "app_only": false,
+     "score": 20,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
+     "posted": "2026-12-30",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
    "chain": "Dave & Buster's",
    "kind": "sit",
    "near": true,
@@ -2157,6 +2627,28 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/cicis-pizza-coupons/",
      "posted": "2026-12-12",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Chipotle",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.chipotle.com/",
+   "offers": [
+    {
+     "text": "$100 Chipotle eGift Card ONLY $85 on BestBuy.com",
+     "start": "2026-12-30",
+     "end": "2026-12-30",
+     "weekdays": [],
+     "code": null,
+     "detail": "Today, December 30th only, head to BestBuy.com to score this $100 Chipotle eGift Card for just $85! $100 Chipotle eGift Card – $85 Note that you will receive this eGift Card shortly via email after purchase, and you can choose to gift it or keep it! Hungry for more? See what these restaurants are serving…",
+     "app_only": false,
+     "score": 25,
+     "source": "Hip2Save",
+     "url": "https://hip2save.com/deals/chipotle-gift-card/",
+     "posted": "2026-12-30",
      "unconfirmed": false
     }
    ]
