@@ -1,5 +1,5 @@
 window.DEALS = {
- "updated": "2026-12-31T12:57-05:00",
+ "updated": "2026-12-31T17:41-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
@@ -54,7 +54,7 @@ window.DEALS = {
   {
    "name": "Southern Savers groceries",
    "ok": true,
-   "count": 49,
+   "count": 50,
    "last_good": "2026-12-31",
    "error": null
   }
@@ -1639,6 +1639,20 @@ window.DEALS = {
      "source": "Southern Savers",
      "url": "https://www.southernsavers.com/1-29-prego-pasta-sauce-with-kroger-ecoupon/",
      "posted": "2026-12-28",
+     "unconfirmed": false
+    },
+    {
+     "text": "$4.99 Margaritaville Appetizers (reg. $11.99)",
+     "start": null,
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "Need appetizers for your New Years celebrations? Print a $1 off Margaritaville coupon to pair with the B1G1 sale at Publix to get Frozen Shrimp (regularly $11.99!) for just $4.99. Publix Margaritaville Deal (ends 1/12): Margaritaville Shrimp Appetizers, Frozen, 8 or 10 oz box, B1G1 at $11.99 ($5.99) -$1 off Margaritaville seafood item (sign up)…",
+     "app_only": false,
+     "score": 43,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/head-to-publix-for-3-99-margaritaville-shrimp-appetizers/",
+     "posted": "2026-12-31",
      "unconfirmed": false
     },
     {
