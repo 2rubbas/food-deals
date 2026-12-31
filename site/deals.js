@@ -1,61 +1,61 @@
 window.DEALS = {
- "updated": "2026-12-30T17:50-05:00",
+ "updated": "2026-12-31T12:57-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
    "name": "EatDrinkDeals",
    "ok": true,
-   "count": 78,
-   "last_good": "2026-12-30",
+   "count": 74,
+   "last_good": "2026-12-31",
    "error": null
   },
   {
    "name": "DealNews restaurants",
    "ok": true,
-   "count": 10,
-   "last_good": "2026-12-30",
+   "count": 9,
+   "last_good": "2026-12-31",
    "error": null
   },
   {
    "name": "DealNews DoorDash",
    "ok": true,
    "count": 10,
-   "last_good": "2026-12-30",
+   "last_good": "2026-12-31",
    "error": null
   },
   {
    "name": "Slickdeals DoorDash",
    "ok": true,
    "count": 2,
-   "last_good": "2026-12-30",
+   "last_good": "2026-12-31",
    "error": null
   },
   {
    "name": "Slickdeals fast food",
    "ok": true,
    "count": 2,
-   "last_good": "2026-12-30",
+   "last_good": "2026-12-31",
    "error": null
   },
   {
    "name": "Hip2Save",
    "ok": true,
-   "count": 8,
-   "last_good": "2026-12-30",
+   "count": 7,
+   "last_good": "2026-12-31",
    "error": null
   },
   {
    "name": "Triangle on the Cheap",
    "ok": true,
-   "count": 1,
-   "last_good": "2026-12-30",
+   "count": 0,
+   "last_good": "2026-12-31",
    "error": null
   },
   {
    "name": "Southern Savers groceries",
    "ok": true,
    "count": 49,
-   "last_good": "2026-12-30",
+   "last_good": "2026-12-31",
    "error": null
   }
  ],
@@ -198,17 +198,17 @@ window.DEALS = {
      "unconfirmed": false
     },
     {
-     "text": "$8 QPC Meal",
+     "text": "$8 Big Mac Or 10-Piece McNuggets Meal",
      "start": null,
      "end": null,
      "weekdays": [],
      "code": null,
-     "detail": "McDonald's Home Alone Meal with collectible socks ends Dec. 27, plus the $8 Quarter Pounder with Cheese Meal and new…",
+     "detail": "McDonald's has an $8 Big Mac or 10-piece McNuggets Meal for a limited time, plus free medium fries with a $1 purchase…",
      "app_only": false,
      "score": 28,
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/mcdonalds-dollar-menu/",
-     "posted": "2026-12-21",
+     "posted": "2026-12-31",
      "unconfirmed": false
     }
    ]
@@ -302,87 +302,6 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Wendy's",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.wendys.com/offers-coupons",
-   "offers": [
-    {
-     "text": "TODAY ONLY! Wendy's Jr. Bacon Cheeseburger Just 1¢ w/ Purchase",
-     "start": "2026-12-30",
-     "end": "2026-12-30",
-     "weekdays": [],
-     "code": null,
-     "detail": "Wendy's deals and specials are always popping up! To take advantage of their best and most current deals, download the free Wendy's App.",
-     "app_only": true,
-     "score": 70,
-     "source": "Hip2Save",
-     "url": "https://hip2save.com/deals/wendys-specials/",
-     "posted": "2026-12-30",
-     "unconfirmed": false
-    },
-    {
-     "text": "Wendy's celebrates National Bacon Day with 1¢ Jr. Bacon Cheeseburgers Dec. 30, with purchase",
-     "start": "2026-12-30",
-     "end": "2026-12-30",
-     "weekdays": [],
-     "code": null,
-     "detail": "Wendy's is celebrating National Bacon Day with a special deal. On Wednesday, December 30, 2026, fans can snag a Jr. Bacon Cheeseburger (JBC) for $0.01 with any purchase by redeeming the offer in the Wendy's app. Wendy's Jr. Bacon Cheeseburger features a fresh, never-frozen square beef patty, topped with two strips of bacon, American cheese,…",
-     "app_only": true,
-     "score": 70,
-     "source": "Triangle on the Cheap",
-     "url": "https://triangleonthecheap.com/wendys-national-bacon-day/",
-     "posted": "2026-12-29",
-     "unconfirmed": false
-    },
-    {
-     "text": "Frosty Key Tag for $3",
-     "start": null,
-     "end": "2027-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "At Wendy's, the Frosty Key Tag costs $3 and gets you a free Jr. Frosty with any qualifying purchase at participating locations. The tag can be redeemed from the date of purchase through 12/31/27, so a single purchase covers a full year of Frosty treats. For each tag sold, 90% goes to the Dave Thomas Foundation for Adoption.",
-     "app_only": false,
-     "score": 50,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Wendys-Frosty-Key-Tag-for-3/22406009.html?iref=rss-c377",
-     "posted": "2026-11-17",
-     "unconfirmed": false,
-     "also": [
-      "EatDrinkDeals"
-     ]
-    },
-    {
-     "text": "$9.99 Dave's Double Combo",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Wendy's new $9.99 Dave's Double Combo is here, plus the $7.99 Dave's Single Combo, $11.99 Holiday Box and $3 Frosty Key…",
-     "app_only": false,
-     "score": 28,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/wendys-coupons-wendys-specials-2/",
-     "posted": "2026-12-19",
-     "unconfirmed": false
-    },
-    {
-     "text": "Jr. Bacon Cheeseburger: 1 cent w/ purchase",
-     "start": "2026-12-30",
-     "end": "2026-12-30",
-     "weekdays": [],
-     "code": null,
-     "detail": "Today only, Wendy's Rewards members can get a Wendy's Jr. Bacon Cheeseburger for 1 cent with a purchase via the app. (Not a member? It's free to join.)",
-     "app_only": true,
-     "score": 25,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Wendys-Jr-Bacon-Cheeseburger-1-cent-w-purchase/22550880.html?iref=rss-c377",
-     "posted": "2026-12-30",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
    "chain": "Circle K",
    "kind": "fast",
    "near": true,
@@ -416,6 +335,56 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/roo-cups-refillable/",
      "posted": "2026-12-30",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Subway",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.subway.com/en-us",
+   "offers": [
+    {
+     "text": "Free Marvel Rivals Codes Thru Jan. 20",
+     "start": null,
+     "end": "2027-01-20",
+     "weekdays": [],
+     "code": null,
+     "detail": "Subway has free Marvel Rivals costume codes with qualifying meals through Jan. 20, plus the $6.99 Meal Deal and $3.99…",
+     "app_only": false,
+     "score": 60,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/subway-deals-specials/",
+     "posted": "2026-12-31",
+     "unconfirmed": false
+    },
+    {
+     "text": "FREE Subway Footlong w/ Gift Card Purchase (Today Only)",
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "weekdays": [],
+     "code": null,
+     "detail": "Don't miss out on the best Subway coupons and specials!",
+     "app_only": false,
+     "score": 60,
+     "source": "Hip2Save",
+     "url": "https://hip2save.com/deals/subway-coupons/",
+     "posted": "2026-12-31",
+     "unconfirmed": false
+    },
+    {
+     "text": "$6.99 Meal",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Subway has free Marvel Rivals costume codes with qualifying meals through Jan. 20, plus the $6.99 Meal Deal and $3.99…",
+     "app_only": false,
+     "score": 28,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/subway-deals-specials/",
+     "posted": "2026-12-31",
      "unconfirmed": false
     }
    ]
@@ -537,20 +506,6 @@ window.DEALS = {
    "link": "https://quickchek.com/",
    "offers": [
     {
-     "text": "Free Drinks Dec. 28-30",
-     "start": "2026-12-28",
-     "end": "2026-12-30",
-     "weekdays": [],
-     "code": null,
-     "detail": "QuickChek Rewards members get a free drink each day Dec. 28-30, plus a free jumbo cookie Dec. 31 and free coffee…",
-     "app_only": true,
-     "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/quickchek-coupons-sub-specials/",
-     "posted": "2026-12-28",
-     "unconfirmed": false
-    },
-    {
      "text": "Free Cookie Dec. 31",
      "start": "2026-12-31",
      "end": "2026-12-31",
@@ -563,45 +518,6 @@ window.DEALS = {
      "url": "https://www.eatdrinkdeals.com/quickchek-coupons-sub-specials/",
      "posted": "2026-12-28",
      "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Cracker Barrel",
-   "kind": "sit",
-   "near": true,
-   "link": "https://www.crackerbarrel.com/",
-   "offers": [
-    {
-     "text": "Kids Eat Free Dec. 26-30",
-     "start": "2026-12-26",
-     "end": "2026-12-30",
-     "weekdays": [],
-     "code": null,
-     "detail": "Kids eat free at Cracker Barrel Dec. 26-30, plus $5 all-you-can-eat pancakes Dec. 31, $9 Early Dinner Deals and $5 Take…",
-     "app_only": false,
-     "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/cracker-barrel-specials-menu/",
-     "posted": "2026-12-27",
-     "unconfirmed": false
-    },
-    {
-     "text": "$5 Pancakes",
-     "start": "2026-12-31",
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Kids eat free at Cracker Barrel Dec. 26-30, plus $5 all-you-can-eat pancakes Dec. 31, $9 Early Dinner Deals and $5 Take…",
-     "app_only": false,
-     "score": 43,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/cracker-barrel-specials-menu/",
-     "posted": "2026-12-27",
-     "unconfirmed": false,
-     "also": [
-      "Hip2Save"
-     ]
     }
    ]
   },
@@ -675,42 +591,6 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/carvel-ice-cream-coupons/",
      "posted": "2026-12-27",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Dunkin'",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.dunkindonuts.com/",
-   "offers": [
-    {
-     "text": "Free MUNCHKINS In January",
-     "start": "2027-01-01",
-     "end": "2027-01-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Dunkin's new Banana Milk menu arrives Dec. 30 with free MUNCHKINS for Rewards members in January, plus the $6 Meal Deal!",
-     "app_only": true,
-     "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/dunkin-donuts-coupon-dunkin-menu/",
-     "posted": "2026-12-26",
-     "unconfirmed": false
-    },
-    {
-     "text": "Dunkin' Rewards Members Get FREE Munchkins on January 8th",
-     "start": "2027-01-08",
-     "end": "2027-01-08",
-     "weekdays": [],
-     "code": null,
-     "detail": "Dunkin Rewards is free to sign up for and you'll score free coffee and other exclusive promos to save on drinks and treats all year long!",
-     "app_only": true,
-     "score": 60,
-     "source": "Hip2Save",
-     "url": "https://hip2save.com/deals/dunkin-rewards/",
-     "posted": "2026-12-29",
      "unconfirmed": false
     }
    ]
@@ -944,8 +824,22 @@ window.DEALS = {
    "link": "https://www.starbucks.com/",
    "offers": [
     {
-     "text": "Last Chance to Win FREE Starbucks for a Year (Ends 12/31)",
-     "start": null,
+     "text": "Starbucks FREE Protein Cold Foam January 1st–4th (Redeem Up to 50 Times!)",
+     "start": "2027-01-01",
+     "end": "2027-01-04",
+     "weekdays": [],
+     "code": null,
+     "detail": "Starting January 1st and running through January 4th, head to Starbucks where Starbucks Rewards members can score FREE Protein Cold Foam on their favorite cold beverages (up to a $2.25 value per drink)! Even better, take advantage of this offer multiple times throughout the promotion – up to a whopping 50 redemptions per member! How…",
+     "app_only": true,
+     "score": 60,
+     "source": "Hip2Save",
+     "url": "https://hip2save.com/deals/starbucks-protein-cold-foam/",
+     "posted": "2026-12-31",
+     "unconfirmed": false
+    },
+    {
+     "text": "Enter to Win FREE Starbucks for a Year (Today Only!)",
+     "start": "2026-12-31",
      "end": "2026-12-31",
      "weekdays": [],
      "code": null,
@@ -954,7 +848,7 @@ window.DEALS = {
      "score": 60,
      "source": "Hip2Save",
      "url": "https://hip2save.com/deals/starbucks-game/",
-     "posted": "2026-12-30",
+     "posted": "2026-12-31",
      "unconfirmed": false
     },
     {
@@ -969,6 +863,42 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/starbucks-happy-hour/",
      "posted": "2026-12-26",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Dunkin'",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.dunkindonuts.com/",
+   "offers": [
+    {
+     "text": "Dunkin' Rewards Members Get FREE Munchkins on January 8th",
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "weekdays": [],
+     "code": null,
+     "detail": "Dunkin Rewards is free to sign up for and you'll score free coffee and other exclusive promos to save on drinks and treats all year long!",
+     "app_only": true,
+     "score": 60,
+     "source": "Hip2Save",
+     "url": "https://hip2save.com/deals/dunkin-rewards/",
+     "posted": "2026-12-29",
+     "unconfirmed": false
+    },
+    {
+     "text": "$6 Meal Deal Through Feb. 16",
+     "start": null,
+     "end": "2027-02-16",
+     "weekdays": [],
+     "code": null,
+     "detail": "Dunkin' has the $6 Meal Deal through Feb. 16, plus a new Banana Milk menu and a free 3-count MUNCHKINS for Rewards…",
+     "app_only": true,
+     "score": 43,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/dunkin-donuts-coupon-dunkin-menu/",
+     "posted": "2026-12-31",
      "unconfirmed": false
     }
    ]
@@ -1063,28 +993,6 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/tijuana-flats-coupons-specials/",
      "posted": "2026-12-27",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Subway",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.subway.com/en-us",
-   "offers": [
-    {
-     "text": "FREE Subway Footlong w/ Gift Card Purchase",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Don't miss out on the best Subway coupons and specials!",
-     "app_only": false,
-     "score": 55,
-     "source": "Hip2Save",
-     "url": "https://hip2save.com/deals/subway-coupons/",
-     "posted": "2026-12-28",
      "unconfirmed": false
     }
    ]
@@ -1706,6 +1614,20 @@ window.DEALS = {
      "unconfirmed": false
     },
     {
+     "text": "$1.24 Planet Oat Oatmilk",
+     "start": null,
+     "end": "2027-01-12",
+     "weekdays": [],
+     "code": null,
+     "detail": "If you use non-dairy milks, head into Publix this week with a printable coupon and stock up for a great price! Get Planet Oat Oatmilk for only $1.24. Publix Planet Oat Deal (ends 1/12): Planet Oat Oatmilk Creamer, or Oatmilk, 32 oz, 52 oz, B1G1 at $4.49 ($2.24) -$1 off Planet Oat Oatmilk 52 oz…",
+     "app_only": false,
+     "score": 50,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/33%c2%a2-silk-almondmilk-at-publix/",
+     "posted": "2026-12-31",
+     "unconfirmed": false
+    },
+    {
      "text": "$1.89 Prego Pasta Sauce",
      "start": null,
      "end": "2027-01-01",
@@ -1717,20 +1639,6 @@ window.DEALS = {
      "source": "Southern Savers",
      "url": "https://www.southernsavers.com/1-29-prego-pasta-sauce-with-kroger-ecoupon/",
      "posted": "2026-12-28",
-     "unconfirmed": false
-    },
-    {
-     "text": "$1.24 Planet Oat Oatmilk",
-     "start": null,
-     "end": "2027-01-01",
-     "weekdays": [],
-     "code": null,
-     "detail": "If you use non-dairy milks, head into Publix this week with a printable coupon and stock up for a great price! Get Planet Oat Oatmilk for only $1.24. Publix Planet Oat Deal (ends 1/1): Planet Oat Oatmilk Creamer, or Oatmilk, 32 oz, 52 oz, B1G1 at $4.49 ($2.24) -$1 off Planet Oat Oatmilk 52 oz…",
-     "app_only": false,
-     "score": 50,
-     "source": "Southern Savers",
-     "url": "https://www.southernsavers.com/33%c2%a2-silk-almondmilk-at-publix/",
-     "posted": "2026-12-26",
      "unconfirmed": false
     },
     {
@@ -1809,6 +1717,45 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/timhortons-coupons-specials/",
      "posted": "2026-12-27",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Wendy's",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.wendys.com/offers-coupons",
+   "offers": [
+    {
+     "text": "Frosty Key Tag for $3",
+     "start": null,
+     "end": "2027-12-31",
+     "weekdays": [],
+     "code": null,
+     "detail": "At Wendy's, the Frosty Key Tag costs $3 and gets you a free Jr. Frosty with any qualifying purchase at participating locations. The tag can be redeemed from the date of purchase through 12/31/27, so a single purchase covers a full year of Frosty treats. For each tag sold, 90% goes to the Dave Thomas Foundation for Adoption.",
+     "app_only": false,
+     "score": 50,
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Wendys-Frosty-Key-Tag-for-3/22406009.html?iref=rss-c377",
+     "posted": "2026-11-17",
+     "unconfirmed": false,
+     "also": [
+      "EatDrinkDeals"
+     ]
+    },
+    {
+     "text": "$9.99 Dave's Double Combo",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Wendy's new $9.99 Dave's Double Combo is here, plus the $7.99 Dave's Single Combo, $11.99 Holiday Box and $3 Frosty Key…",
+     "app_only": false,
+     "score": 28,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/wendys-coupons-wendys-specials-2/",
+     "posted": "2026-12-19",
      "unconfirmed": false
     }
    ]
@@ -1936,46 +1883,28 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Crumbl",
-   "kind": "fast",
+   "chain": "Cracker Barrel",
+   "kind": "sit",
    "near": true,
-   "link": "https://crumblcookies.com/",
+   "link": "https://www.crackerbarrel.com/",
    "offers": [
     {
-     "text": "$0.99 Value Menu",
-     "start": null,
-     "end": null,
+     "text": "$5 Pancakes",
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "weekdays": [],
      "code": null,
-     "detail": "Crumbl has $0.99 Cookie Thins and Dirty Sodas on its Value Menu, plus a free Large dessert when you earn 500 Crumbs…",
+     "detail": "Kids eat free at Cracker Barrel Dec. 26-30, plus $5 all-you-can-eat pancakes Dec. 31, $9 Early Dinner Deals and $5 Take…",
      "app_only": false,
-     "score": 45,
+     "score": 43,
      "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/crumbl-coupons-promo-codes/",
-     "posted": "2026-12-16",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Panda Express",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.pandaexpress.com/",
-   "offers": [
-    {
-     "text": "$2.55 Chocolate Rangoons",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Panda Express gives a $10 bonus card with $50 in gift cards through Dec. 26, plus Triple Chocolate Rangoons from $2.55…",
-     "app_only": false,
-     "score": 45,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/panda-express-specials-deals/",
-     "posted": "2026-12-16",
-     "unconfirmed": false
+     "url": "https://www.eatdrinkdeals.com/cracker-barrel-specials-menu/",
+     "posted": "2026-12-27",
+     "unconfirmed": false,
+     "also": [
+      "DealNews",
+      "Hip2Save"
+     ]
     }
    ]
   },
@@ -2016,20 +1945,6 @@ window.DEALS = {
      "detail": "Panera's Unlimited Sip Club is $5 a month for five months when you join by Dec. 31, plus new holiday White Mochas, $4…",
      "app_only": false,
      "score": 43,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/panera-bread-specials-and-deals-2/",
-     "posted": "2026-12-16",
-     "unconfirmed": false
-    },
-    {
-     "text": "$4.99 Mix & Match",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Panera's Unlimited Sip Club is $5 a month for five months when you join by Dec. 31, plus new holiday White Mochas, $4…",
-     "app_only": false,
-     "score": 38,
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/panera-bread-specials-and-deals-2/",
      "posted": "2026-12-16",
@@ -2397,30 +2312,6 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Bonefish Grill",
-   "kind": "sit",
-   "near": true,
-   "link": "https://www.bonefishgrill.com/",
-   "offers": [
-    {
-     "text": "$7 Bang Wednesday",
-     "start": null,
-     "end": null,
-     "weekdays": [
-      2
-     ],
-     "code": null,
-     "detail": "Bonefish Grill gives a $10 bonus card with every $50 in gift cards through Dec. 31, plus a $15.9 Prix Fixe Lunch, $5…",
-     "app_only": false,
-     "score": 33,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/bonefish-grill-happy-hour/",
-     "posted": "2026-12-16",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
    "chain": "Corner Bakery",
    "kind": "fast",
    "near": true,
@@ -2669,50 +2560,6 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/cicis-pizza-coupons/",
      "posted": "2026-12-12",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Chipotle",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.chipotle.com/",
-   "offers": [
-    {
-     "text": "$100 Chipotle eGift Card ONLY $85 on BestBuy.com",
-     "start": "2026-12-30",
-     "end": "2026-12-30",
-     "weekdays": [],
-     "code": null,
-     "detail": "Today, December 30th only, head to BestBuy.com to score this $100 Chipotle eGift Card for just $85! $100 Chipotle eGift Card – $85 Note that you will receive this eGift Card shortly via email after purchase, and you can choose to gift it or keep it! Hungry for more? See what these restaurants are serving…",
-     "app_only": false,
-     "score": 25,
-     "source": "Hip2Save",
-     "url": "https://hip2save.com/deals/chipotle-gift-card/",
-     "posted": "2026-12-30",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Red Lobster",
-   "kind": "sit",
-   "near": true,
-   "link": "https://www.redlobster.com/",
-   "offers": [
-    {
-     "text": "Feast Four Me for $13 + dine-in only",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Red Lobster's new Feast Four Me meal costs $13 and includes Cheddar Bay Biscuits, two shrimp flavors, a side, and a Brownie à la Mode, available for dine-in at participating locations.",
-     "app_only": false,
-     "score": 20,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Red-Lobster-Feast-Four-Me-for-13-dine-in-only/22481720.html?iref=rss-c377",
-     "posted": "2026-12-09",
      "unconfirmed": false
     }
    ]
