@@ -35,6 +35,51 @@
     "posted": "2027-01-01"
    },
    {
+    "chain": "Shake Shack",
+    "kind": "fast",
+    "text": "ShackBurger BOGO",
+    "start": null,
+    "end": "2027-01-04",
+    "weekdays": [],
+    "code": null,
+    "detail": "Shake Shack has a ShackBurger BOGO every day through Jan. 4. Also get a free Chicken Shack with a $10 order on Sundays…",
+    "app_only": false,
+    "score": 60,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/",
+    "posted": "2027-01-01"
+   },
+   {
+    "chain": "Shake Shack",
+    "kind": "fast",
+    "text": "$1 Sodas",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "Shake Shack has a ShackBurger BOGO every day through Jan. 4. Also get a free Chicken Shack with a $10 order on Sundays…",
+    "app_only": false,
+    "score": 45,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/",
+    "posted": "2027-01-01"
+   },
+   {
+    "chain": "Shake Shack",
+    "kind": "fast",
+    "text": "$5 Shakes",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "Shake Shack has a ShackBurger BOGO every day through Jan. 4. Also get a free Chicken Shack with a $10 order on Sundays…",
+    "app_only": false,
+    "score": 38,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/",
+    "posted": "2027-01-01"
+   },
+   {
     "chain": "Zaxby's",
     "kind": "fast",
     "text": "$5 Off Or $12 Off Zax Packz Through Jan. 3",
@@ -541,6 +586,21 @@
     "posted": "2026-12-30"
    },
    {
+    "chain": "Noodles & Co.",
+    "kind": "fast",
+    "text": "Free Delivery",
+    "start": null,
+    "end": "2027-02-28",
+    "weekdays": [],
+    "code": null,
+    "detail": "Noodles & Company has free delivery now through Feb. 28, Delicious Duos from $9.95 and more deals.",
+    "app_only": false,
+    "score": 60,
+    "source": "EatDrinkDeals",
+    "url": "https://www.eatdrinkdeals.com/noodles-co-coupon-specials/",
+    "posted": "2026-12-30"
+   },
+   {
     "chain": "Circle K",
     "kind": "fast",
     "text": "Free Coffee Mondays In January",
@@ -814,36 +874,6 @@
     "score": 45,
     "source": "EatDrinkDeals",
     "url": "https://www.eatdrinkdeals.com/chevys-coupons/",
-    "posted": "2026-12-27"
-   },
-   {
-    "chain": "Shake Shack",
-    "kind": "fast",
-    "text": "$1 Sodas",
-    "start": null,
-    "end": null,
-    "weekdays": [],
-    "code": null,
-    "detail": "Shake Shack has a ShackBurger BOGO every day through Dec. 31. Also get a free Chicken Shack with a $10 order on Sundays…",
-    "app_only": false,
-    "score": 45,
-    "source": "EatDrinkDeals",
-    "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/",
-    "posted": "2026-12-27"
-   },
-   {
-    "chain": "Shake Shack",
-    "kind": "fast",
-    "text": "$5 Shakes",
-    "start": null,
-    "end": null,
-    "weekdays": [],
-    "code": null,
-    "detail": "Shake Shack has a ShackBurger BOGO every day through Dec. 31. Also get a free Chicken Shack with a $10 order on Sundays…",
-    "app_only": false,
-    "score": 38,
-    "source": "EatDrinkDeals",
-    "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/",
     "posted": "2026-12-27"
    },
    {
@@ -1359,6 +1389,36 @@
  "Hip2Save": {
   "checked": "2027-01-01",
   "deals": [
+   {
+    "chain": "Denny's",
+    "kind": "sit",
+    "text": "Get an Appetizer, Entrée & Drink for Just $6.99 at Denny's!",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "Denny's offers up the best coupons and specials to help you save on yummy pancakes and more! Save big on a meal out with their latest offer.",
+    "app_only": false,
+    "score": 28,
+    "source": "Hip2Save",
+    "url": "https://hip2save.com/deals/dennys-coupon/",
+    "posted": "2027-01-01"
+   },
+   {
+    "chain": "Pizza Hut",
+    "kind": "fast",
+    "text": "Pizza Hut's Triple Treat Box Is BACK: 2 Pizzas, Breadsticks & Dessert for Just $21.99",
+    "start": null,
+    "end": null,
+    "weekdays": [],
+    "code": null,
+    "detail": "Pizza Hut always offers a hot coupon code and delivery specials for online orders! You can often get 50% off pizzas. Take the night off from cooking!",
+    "app_only": false,
+    "score": 20,
+    "source": "Hip2Save",
+    "url": "https://hip2save.com/deals/pizza-hut-coupon-code/",
+    "posted": "2027-01-01"
+   },
    {
     "chain": "Starbucks",
     "kind": "fast",
