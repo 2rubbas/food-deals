@@ -1,118 +1,65 @@
 window.DEALS = {
- "updated": "2026-12-31T17:41-05:00",
+ "updated": "2027-01-01T13:19-05:00",
  "area": "Raleigh, NC",
  "sources": [
   {
    "name": "EatDrinkDeals",
    "ok": true,
-   "count": 74,
-   "last_good": "2026-12-31",
+   "count": 76,
+   "last_good": "2027-01-01",
    "error": null
   },
   {
    "name": "DealNews restaurants",
    "ok": true,
-   "count": 9,
-   "last_good": "2026-12-31",
+   "count": 7,
+   "last_good": "2027-01-01",
    "error": null
   },
   {
    "name": "DealNews DoorDash",
    "ok": true,
-   "count": 10,
-   "last_good": "2026-12-31",
+   "count": 1,
+   "last_good": "2027-01-01",
    "error": null
   },
   {
    "name": "Slickdeals DoorDash",
    "ok": true,
    "count": 2,
-   "last_good": "2026-12-31",
+   "last_good": "2027-01-01",
    "error": null
   },
   {
    "name": "Slickdeals fast food",
    "ok": true,
-   "count": 2,
-   "last_good": "2026-12-31",
+   "count": 1,
+   "last_good": "2027-01-01",
    "error": null
   },
   {
    "name": "Hip2Save",
    "ok": true,
-   "count": 7,
-   "last_good": "2026-12-31",
+   "count": 4,
+   "last_good": "2027-01-01",
    "error": null
   },
   {
    "name": "Triangle on the Cheap",
    "ok": true,
    "count": 0,
-   "last_good": "2026-12-31",
+   "last_good": "2027-01-01",
    "error": null
   },
   {
    "name": "Southern Savers groceries",
    "ok": true,
-   "count": 50,
-   "last_good": "2026-12-31",
+   "count": 51,
+   "last_good": "2027-01-01",
    "error": null
   }
  ],
  "chains": [
-  {
-   "chain": "Shake Shack",
-   "kind": "fast",
-   "near": true,
-   "link": "https://shakeshack.com/",
-   "offers": [
-    {
-     "text": "Single ShackBurger: Buy one get one free",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": "OURTREAT",
-     "detail": "Shake Shack is offering a buy one, get one free deal on Single ShackBurgers through December 31 with promo code \"OURTREAT\", part of its weekly December holiday deal drops.",
-     "app_only": false,
-     "score": 95,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Shake-Shack-Single-Shack-Burger-Buy-one-get-one-free/22530165.html?iref=rss-c377",
-     "posted": "2026-12-22",
-     "unconfirmed": false,
-     "also": [
-      "EatDrinkDeals"
-     ]
-    },
-    {
-     "text": "$1 Sodas",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Shake Shack has a ShackBurger BOGO every day through Dec. 31. Also get a free Chicken Shack with a $10 order on Sundays…",
-     "app_only": false,
-     "score": 45,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/",
-     "posted": "2026-12-27",
-     "unconfirmed": false
-    },
-    {
-     "text": "$5 Shakes",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Shake Shack has a ShackBurger BOGO every day through Dec. 31. Also get a free Chicken Shack with a $10 order on Sundays…",
-     "app_only": false,
-     "score": 38,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/",
-     "posted": "2026-12-27",
-     "unconfirmed": false
-    }
-   ]
-  },
   {
    "chain": "KFC",
    "kind": "fast",
@@ -173,42 +120,6 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/",
      "posted": "2026-12-27",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "McDonald's",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.mcdonalds.com/us/en-us/deals.html",
-   "offers": [
-    {
-     "text": "$2 Breakfast Sandwiches and Free Medium Fries",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "McDonald's is bringing back its popular $2 breakfast sandwich deal , and the offer is redeemable once per week through December 31, 2026. The eligible items are the Egg McMuffin, Bacon, Egg & Cheese Biscuit, Sausage McMuffin with Egg, Bacon, Egg & Cheese…",
-     "app_only": false,
-     "score": 85,
-     "source": "Slickdeals",
-     "url": "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/",
-     "posted": "2026-12-01",
-     "unconfirmed": false
-    },
-    {
-     "text": "$8 Big Mac Or 10-Piece McNuggets Meal",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "McDonald's has an $8 Big Mac or 10-piece McNuggets Meal for a limited time, plus free medium fries with a $1 purchase…",
-     "app_only": false,
-     "score": 28,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/mcdonalds-dollar-menu/",
-     "posted": "2026-12-31",
      "unconfirmed": false
     }
    ]
@@ -302,6 +213,64 @@ window.DEALS = {
    ]
   },
   {
+   "chain": "Firebirds",
+   "kind": "sit",
+   "near": true,
+   "link": "https://firebirdsrestaurants.com/",
+   "offers": [
+    {
+     "text": "20% Off ToGo Plus Free Delivery Jan. 1-3",
+     "start": "2027-01-01",
+     "end": "2027-01-03",
+     "weekdays": [],
+     "code": null,
+     "detail": "Firebirds has 20% off ToGo orders plus free delivery Jan. 1-3 with code TAKE20, plus $7 Double Black Diamond Martinis…",
+     "app_only": false,
+     "score": 70,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/firebirds-coupons-specials/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Krispy Kreme",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.krispykreme.com/offers",
+   "offers": [
+    {
+     "text": "Krispy Kreme Celebrates 2027 w/ 24 Doughnuts for $20.27 (Just 84¢ Each!) – TODAY Only!",
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "weekdays": [],
+     "code": null,
+     "detail": "Love doughnuts? If so, you're gonna love this post where we share the best Krispy Kreme coupon and offers available so that you can enjoy them anytime!",
+     "app_only": false,
+     "score": 70,
+     "source": "Hip2Save",
+     "url": "https://hip2save.com/deals/krispy-kreme-coupon/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    },
+    {
+     "text": "Free Doughnut",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Krispy Kreme has a new Biscoff-topped cinnamon roll, plus a free doughnut with any purchase when you join Rewards and…",
+     "app_only": true,
+     "score": 55,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/krispy-kreme-donuts-special/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
    "chain": "Circle K",
    "kind": "fast",
    "near": true,
@@ -340,6 +309,44 @@ window.DEALS = {
    ]
   },
   {
+   "chain": "Smashburger",
+   "kind": "fast",
+   "near": true,
+   "link": "https://smashburger.com/",
+   "offers": [
+    {
+     "text": "Kids Eat Free Wed",
+     "start": null,
+     "end": null,
+     "weekdays": [
+      2
+     ],
+     "code": null,
+     "detail": "Smashburger has $5 off your first $15 order when you join SmashRewards, plus free Kids Meals on Wednesdays and 15% off…",
+     "app_only": false,
+     "score": 60,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    },
+    {
+     "text": "$5 Off $15 With Rewards",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Smashburger has $5 off your first $15 order when you join SmashRewards, plus free Kids Meals on Wednesdays and 15% off…",
+     "app_only": true,
+     "score": 20,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
    "chain": "Subway",
    "kind": "fast",
    "near": true,
@@ -356,21 +363,7 @@ window.DEALS = {
      "score": 60,
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/subway-deals-specials/",
-     "posted": "2026-12-31",
-     "unconfirmed": false
-    },
-    {
-     "text": "FREE Subway Footlong w/ Gift Card Purchase (Today Only)",
-     "start": "2026-12-31",
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Don't miss out on the best Subway coupons and specials!",
-     "app_only": false,
-     "score": 60,
-     "source": "Hip2Save",
-     "url": "https://hip2save.com/deals/subway-coupons/",
-     "posted": "2026-12-31",
+     "posted": "2027-01-01",
      "unconfirmed": false
     },
     {
@@ -384,7 +377,103 @@ window.DEALS = {
      "score": 28,
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/subway-deals-specials/",
-     "posted": "2026-12-31",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Tim Hortons",
+   "kind": "fast",
+   "near": false,
+   "link": "https://www.timhortons.com/",
+   "offers": [
+    {
+     "text": "Free Coffee Mondays",
+     "start": null,
+     "end": null,
+     "weekdays": [
+      0
+     ],
+     "code": null,
+     "detail": "Tims Rewards members get a free small coffee with a $1 purchase every Monday in January, plus double points, $2 holiday…",
+     "app_only": true,
+     "score": 60,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/timhortons-coupons-specials/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Jamba",
+   "kind": "fast",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "Free Shot With Açaí Through Jan. 10",
+     "start": null,
+     "end": "2027-01-10",
+     "weekdays": [],
+     "code": null,
+     "detail": "Jamba Rewards members get a free Shot with any Açaí bowl or Açaí smoothie through Jan. 10, plus 50% off a smoothie when…",
+     "app_only": true,
+     "score": 60,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/jamba-juice-online-coupon/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    },
+    {
+     "text": "50% Off",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Jamba Rewards members get a free Shot with any Açaí bowl or Açaí smoothie through Jan. 10, plus 50% off a smoothie when…",
+     "app_only": true,
+     "score": 45,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/jamba-juice-online-coupon/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Bob Evans",
+   "kind": "sit",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "Free Cinnamon Roll With $15",
+     "start": null,
+     "end": "2027-01-01",
+     "weekdays": [],
+     "code": null,
+     "detail": "Bob Evans has a free Big Ol' Cinnamon Roll when you spend $15 or more through Jan. 1, plus 15% off online orders…",
+     "app_only": false,
+     "score": 60,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/bob-evans-coupons/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    },
+    {
+     "text": "15% Off",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Bob Evans has a free Big Ol' Cinnamon Roll when you spend $15 or more through Jan. 1, plus 15% off online orders…",
+     "app_only": false,
+     "score": 27,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/bob-evans-coupons/",
+     "posted": "2027-01-01",
      "unconfirmed": false
     }
    ]
@@ -478,86 +567,6 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Tropical Smoothie",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.tropicalsmoothiecafe.com/",
-   "offers": [
-    {
-     "text": "Free Smoothie With Food Through Jan. 3",
-     "start": null,
-     "end": "2027-01-03",
-     "weekdays": [],
-     "code": "CHEER26",
-     "detail": "Tropical Smoothie Cafe has a free 24 oz. smoothie with any bowl or food item through Jan. 3 with code CHEER26, plus $2…",
-     "app_only": false,
-     "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/tropical-smoothie-coupons/",
-     "posted": "2026-12-28",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "QuickChek",
-   "kind": "fast",
-   "near": false,
-   "link": "https://quickchek.com/",
-   "offers": [
-    {
-     "text": "Free Cookie Dec. 31",
-     "start": "2026-12-31",
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "QuickChek Rewards members get a free drink each day Dec. 28-30, plus a free jumbo cookie Dec. 31 and free coffee…",
-     "app_only": true,
-     "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/quickchek-coupons-sub-specials/",
-     "posted": "2026-12-28",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Fogo de Chao",
-   "kind": "sit",
-   "near": true,
-   "link": "https://fogodechao.com/",
-   "offers": [
-    {
-     "text": "Free Toast On New Year's Eve",
-     "start": "2026-12-31",
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Fogo de Chao has All-Day Happy Hour on New Year's Eve and a free toast and dessert with reservations after 10 p.m…",
-     "app_only": false,
-     "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/fogo-de-chao-coupons-specials/",
-     "posted": "2026-12-27",
-     "unconfirmed": false
-    },
-    {
-     "text": "Happy Hour",
-     "start": "2026-12-31",
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Fogo de Chao has All-Day Happy Hour on New Year's Eve and a free toast and dessert with reservations after 10 p.m…",
-     "app_only": false,
-     "score": 25,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/fogo-de-chao-coupons-specials/",
-     "posted": "2026-12-27",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
    "chain": "Carvel",
    "kind": "fast",
    "near": true,
@@ -591,42 +600,6 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/carvel-ice-cream-coupons/",
      "posted": "2026-12-27",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Burger King",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.bk.com/offers",
-   "offers": [
-    {
-     "text": "Snoopy Free Food Game",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Burger King's Snoopy's Holiday Hangout game has free food daily through Dec. 31, plus $8.99 Whopper Meals, a BOGO…",
-     "app_only": false,
-     "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/burgerking-menu/",
-     "posted": "2026-12-26",
-     "unconfirmed": false
-    },
-    {
-     "text": "$8.99 Whopper Meal",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Burger King's Snoopy's Holiday Hangout game has free food daily through Dec. 31, plus $8.99 Whopper Meals, a BOGO…",
-     "app_only": false,
-     "score": 28,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/burgerking-menu/",
-     "posted": "2026-12-26",
      "unconfirmed": false
     }
    ]
@@ -796,59 +769,23 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Rubio's",
-   "kind": "fast",
-   "near": false,
-   "link": "https://rubios.com/",
-   "offers": [
-    {
-     "text": "Free Gift Every Visit",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Rubio's Rewards members get a free gift after every visit through Dec. 31, plus a $5 bonus card with every $25 gift…",
-     "app_only": true,
-     "score": 60,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/rubios-coupons/",
-     "posted": "2026-12-21",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
    "chain": "Starbucks",
    "kind": "fast",
    "near": true,
    "link": "https://www.starbucks.com/",
    "offers": [
     {
-     "text": "Starbucks FREE Protein Cold Foam January 1st–4th (Redeem Up to 50 Times!)",
-     "start": "2027-01-01",
+     "text": "FREE Starbucks Protein Cold Foam on Any Cold Beverage",
+     "start": null,
      "end": "2027-01-04",
      "weekdays": [],
      "code": null,
-     "detail": "Starting January 1st and running through January 4th, head to Starbucks where Starbucks Rewards members can score FREE Protein Cold Foam on their favorite cold beverages (up to a $2.25 value per drink)! Even better, take advantage of this offer multiple times throughout the promotion – up to a whopping 50 redemptions per member! How…",
+     "detail": "Through January 4th, head to Starbucks where Starbucks Rewards members can score FREE Protein Cold Foam on their favorite cold beverages (up to a $2.25 value per drink)! Even better, take advantage of this offer multiple times throughout the promotion – up to a whopping 50 redemptions per member! How to score your FREE Starbucks…",
      "app_only": true,
      "score": 60,
      "source": "Hip2Save",
      "url": "https://hip2save.com/deals/starbucks-protein-cold-foam/",
-     "posted": "2026-12-31",
-     "unconfirmed": false
-    },
-    {
-     "text": "Enter to Win FREE Starbucks for a Year (Today Only!)",
-     "start": "2026-12-31",
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Looking for the lastest Starbucks Game to play? We have all the info and we're sharing the perks on why you need to be a Starbucks Rewards member!",
-     "app_only": true,
-     "score": 60,
-     "source": "Hip2Save",
-     "url": "https://hip2save.com/deals/starbucks-game/",
-     "posted": "2026-12-31",
+     "posted": "2027-01-01",
      "unconfirmed": false
     },
     {
@@ -899,6 +836,28 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/dunkin-donuts-coupon-dunkin-menu/",
      "posted": "2026-12-31",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Nathan's Famous",
+   "kind": "fast",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "BOGO Hot Dogs And Chicken",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Nathan's Famous has new BOGO hot dog and Single Crispy Chicken Sandwich coupons with any beverage, good through Jan. 31!",
+     "app_only": false,
+     "score": 55,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/nathans-famous-coupons-deals/",
+     "posted": "2027-01-01",
      "unconfirmed": false
     }
    ]
@@ -1614,6 +1573,20 @@ window.DEALS = {
      "unconfirmed": false
     },
     {
+     "text": "$1.99 Philadelphia Cream Cheese",
+     "start": null,
+     "end": "2027-01-05",
+     "weekdays": [],
+     "code": null,
+     "detail": "Have bagels on your breakfast menu? Head in to Kroger or Publix to pick up Philadelphia Cream Cheese for just $1.99. The Kroger deal runs through 1/5, and the Publix deal will end on 1/12. Philadelphia Cream Cheese Deals: Publix – Kraft Philadelphia Cream Cheese, 8 oz box, $2.50 -.50/1 Philadelphia Original Cream Cheese Brick,…",
+     "app_only": false,
+     "score": 50,
+     "source": "Southern Savers",
+     "url": "https://www.southernsavers.com/2-20-philadelphia-cream-cheese-deals-at-publix-kroger/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    },
+    {
      "text": "$1.24 Planet Oat Oatmilk",
      "start": null,
      "end": "2027-01-12",
@@ -1714,23 +1687,39 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Tim Hortons",
-   "kind": "fast",
-   "near": false,
-   "link": "https://www.timhortons.com/",
+   "chain": "Famous Dave's",
+   "kind": "sit",
+   "near": true,
+   "link": null,
    "offers": [
     {
-     "text": "$2 Holiday Drinks In The App Through Jan. 3",
+     "text": "$20 Half Slab Wednesdays",
      "start": null,
-     "end": "2027-01-03",
-     "weekdays": [],
+     "end": null,
+     "weekdays": [
+      2
+     ],
      "code": null,
-     "detail": "Tims Rewards members get any size holiday drink for $2 through Jan. 3 in the Tim Hortons app or online, plus 10 Timbits…",
+     "detail": "Famous Dave's has $5 off when you join Rewards, $3 off when you sign up for texts and a $20 Half Slab Platter on…",
      "app_only": true,
      "score": 50,
      "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/timhortons-coupons-specials/",
-     "posted": "2026-12-27",
+     "url": "https://www.eatdrinkdeals.com/famous-daves-specials-deals/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    },
+    {
+     "text": "$5 Off Rewards",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Famous Dave's has $5 off when you join Rewards, $3 off when you sign up for texts and a $20 Half Slab Platter on…",
+     "app_only": true,
+     "score": 20,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/famous-daves-specials-deals/",
+     "posted": "2027-01-01",
      "unconfirmed": false
     }
    ]
@@ -1775,56 +1764,6 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Smashburger",
-   "kind": "fast",
-   "near": true,
-   "link": "https://smashburger.com/",
-   "offers": [
-    {
-     "text": "BOGO 50%",
-     "start": null,
-     "end": null,
-     "weekdays": [],
-     "code": null,
-     "detail": "Smashburger Rewards members get a $10 reward when they spend $25 through Dec. 31, plus BOGO 50% off entrees on weekday…",
-     "app_only": true,
-     "score": 45,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/",
-     "posted": "2026-12-30",
-     "unconfirmed": false
-    },
-    {
-     "text": "Get $10 Through Dec. 31",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Smashburger Rewards members get a $10 reward when they spend $25 through Dec. 31, plus BOGO 50% off entrees on weekday…",
-     "app_only": true,
-     "score": 33,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/",
-     "posted": "2026-12-30",
-     "unconfirmed": false
-    },
-    {
-     "text": "Spend $25",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Smashburger Rewards members get a $10 reward when they spend $25 through Dec. 31, plus BOGO 50% off entrees on weekday…",
-     "app_only": true,
-     "score": 25,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/",
-     "posted": "2026-12-30",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
    "chain": "Chevys",
    "kind": "sit",
    "near": false,
@@ -1855,6 +1794,42 @@ window.DEALS = {
      "score": 25,
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/chevys-coupons/",
+     "posted": "2026-12-27",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Shake Shack",
+   "kind": "fast",
+   "near": true,
+   "link": "https://shakeshack.com/",
+   "offers": [
+    {
+     "text": "$1 Sodas",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Shake Shack has a ShackBurger BOGO every day through Dec. 31. Also get a free Chicken Shack with a $10 order on Sundays…",
+     "app_only": false,
+     "score": 45,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/",
+     "posted": "2026-12-27",
+     "unconfirmed": false
+    },
+    {
+     "text": "$5 Shakes",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Shake Shack has a ShackBurger BOGO every day through Dec. 31. Also get a free Chicken Shack with a $10 order on Sundays…",
+     "app_only": false,
+     "score": 38,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/",
      "posted": "2026-12-27",
      "unconfirmed": false
     }
@@ -1897,71 +1872,23 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Cracker Barrel",
+   "chain": "Peet's Coffee",
    "kind": "sit",
    "near": true,
-   "link": "https://www.crackerbarrel.com/",
+   "link": null,
    "offers": [
     {
-     "text": "$5 Pancakes",
-     "start": "2026-12-31",
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Kids eat free at Cracker Barrel Dec. 26-30, plus $5 all-you-can-eat pancakes Dec. 31, $9 Early Dinner Deals and $5 Take…",
-     "app_only": false,
-     "score": 43,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/cracker-barrel-specials-menu/",
-     "posted": "2026-12-27",
-     "unconfirmed": false,
-     "also": [
-      "DealNews",
-      "Hip2Save"
-     ]
-    }
-   ]
-  },
-  {
-   "chain": "Penn Station",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.penn-station.com/",
-   "offers": [
-    {
-     "text": "$5.99 Small Subs With 599SUB Through Dec. 31",
+     "text": "30% Off Subscriptions Through Jan. 4",
      "start": null,
-     "end": "2026-12-31",
+     "end": "2027-01-04",
      "weekdays": [],
-     "code": "599SUB",
-     "detail": "Penn Station has any small sub for $5.99 with code 599SUB through Dec. 31, plus a $5 bonus card with every $25 in gift…",
+     "code": "NEWYEAR",
+     "detail": "Peet's Coffee has 30% off your first six shipments of a new subscription through Jan. 4 with code NEWYEAR, plus a free…",
      "app_only": false,
-     "score": 43,
+     "score": 40,
      "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/penn-station-coupons-specials/",
-     "posted": "2026-12-27",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Panera",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.panerabread.com/",
-   "offers": [
-    {
-     "text": "$5 Sip Club Through Dec. 31",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Panera's Unlimited Sip Club is $5 a month for five months when you join by Dec. 31, plus new holiday White Mochas, $4…",
-     "app_only": false,
-     "score": 43,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/panera-bread-specials-and-deals-2/",
-     "posted": "2026-12-16",
+     "url": "https://www.eatdrinkdeals.com/peets-coffee-coupons-deals/",
+     "posted": "2027-01-01",
      "unconfirmed": false
     }
    ]
@@ -2001,154 +1928,17 @@ window.DEALS = {
      "unconfirmed": false
     },
     {
-     "text": "35% off",
+     "text": "15% off your first order for new and returning customers",
      "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": "BEEF50",
-     "detail": "Get 35% off at DoorDash with promo code \"BEEF50\". This deal ends December 31, 2026.",
-     "app_only": false,
-     "score": 12,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/s61024/Door-Dash/21809539.html?iref=rss",
-     "posted": "2026-02-11",
-     "unconfirmed": true
-    },
-    {
-     "text": "30% off",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": "YUMM40",
-     "detail": "Take 30% off your next DoorDash purchase with promo code \"YUMM40\". This offer is valid through December 31, 2026.",
-     "app_only": false,
-     "score": 10,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/s61024/Door-Dash/21809540.html?iref=rss",
-     "posted": "2026-02-11",
-     "unconfirmed": true
-    },
-    {
-     "text": "25% off",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": "GET40DEAL",
-     "detail": "Use promo code \"GET40DEAL\" to get 25% off at DoorDash. This coupon code expires December 31, 2026.",
-     "app_only": false,
-     "score": 7,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/s61024/Door-Dash/21809548.html?iref=rss",
-     "posted": "2026-02-11",
-     "unconfirmed": true
-    },
-    {
-     "text": "20% off $25",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": "GAMEDAY",
-     "detail": "Use promo code \"GAMEDAY\" to get 20% off orders of $25 or more at DoorDash. This offer ends December 31, 2026.",
-     "app_only": false,
-     "score": 5,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/s61024/Door-Dash/21809547.html?iref=rss",
-     "posted": "2026-02-11",
-     "unconfirmed": true
-    },
-    {
-     "text": "Up to 15% off",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": "DPGAME26",
-     "detail": "Apply promo code \"DPGAME26\" to get up to 15% off your next DoorDash purchase. This coupon code expires December 31, 2026.",
-     "app_only": false,
-     "score": 2,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/s61024/Door-Dash/21809541.html?iref=rss",
-     "posted": "2026-02-11",
-     "unconfirmed": true
-    },
-    {
-     "text": "7-Eleven at DoorDash Promo Code for $8 off $25",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": "7E8OFF",
-     "detail": "Use DoorDash's October 2025 promo code \"7E8OFF\" to get $8 off 7-Eleven orders of $25 or more. Note that some exclusions apply, including alcohol purchases. Deal is valid until December 31, 2026.",
-     "app_only": false,
-     "score": -5,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/s61024/Door-Dash/21809550.html?iref=rss",
-     "posted": "2026-02-11",
-     "unconfirmed": true
-    },
-    {
-     "text": "$10 off",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": "GETHALF",
-     "detail": "Take $10 off your next DoorDash purchase with promo code \"GETHALF\". This coupon code expires December 31, 2026.",
-     "app_only": false,
-     "score": -5,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/s61024/Door-Dash/21809545.html?iref=rss",
-     "posted": "2026-02-11",
-     "unconfirmed": true
-    },
-    {
-     "text": "$3 off",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": "HANGRY",
-     "detail": "Take $3 off your next purchase at DoorDash with promo code \"HANGRY\". This deal ends December 31, 2026.",
-     "app_only": false,
-     "score": -5,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/s61024/Door-Dash/21809538.html?iref=rss",
-     "posted": "2026-02-11",
-     "unconfirmed": true
-    },
-    {
-     "text": "New Customer First Order Deal: 15% off, up to $10",
-     "start": null,
-     "end": "2026-12-31",
+     "end": null,
      "weekdays": [],
      "code": "USEG15OFF4Q26",
-     "detail": "With promo code \"USEG15OFF4Q26\", new DoorDash customers get 15% off their first order, up to $10. The discount requires a $15 minimum subtotal before fees and taxes, and it doesn't apply to alcohol purchases. The code is valid through December 31.",
+     "detail": "",
      "app_only": false,
-     "score": -13,
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Door-Dash-New-Customer-First-Order-Deal-15-off-up-to-10/22304521.html?iref=rss",
-     "posted": "2026-10-22",
-     "unconfirmed": false,
-     "also": [
-      "Slickdeals"
-     ]
-    }
-   ]
-  },
-  {
-   "chain": "Baskin-Robbins",
-   "kind": "fast",
-   "near": true,
-   "link": "https://www.baskinrobbins.com/en/rewards",
-   "offers": [
-    {
-     "text": "31% Off Scoops Dec. 31 For Rewards Members",
-     "start": "2026-12-31",
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Baskin-Robbins Rewards members get 31% off all scoops on Dec. 31, plus a free scoop after your first purchase when you…",
-     "app_only": true,
-     "score": 40,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/baskin-robbins-coupons/",
-     "posted": "2026-12-24",
+     "score": 12,
+     "source": "Slickdeals",
+     "url": "https://daily.slickdeals.net/stores/doordash-promo-code/",
+     "posted": "2026-12-23",
      "unconfirmed": false
     }
    ]
@@ -2278,30 +2068,6 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Firebirds",
-   "kind": "sit",
-   "near": true,
-   "link": "https://firebirdsrestaurants.com/",
-   "offers": [
-    {
-     "text": "$7 Martini Mondays",
-     "start": null,
-     "end": null,
-     "weekdays": [
-      0
-     ],
-     "code": null,
-     "detail": "Firebirds has $7 Double Black Diamond Martinis all day on Mondays, plus $30 in bonus cards with every $100 in gift…",
-     "app_only": false,
-     "score": 33,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/firebirds-coupons-specials/",
-     "posted": "2026-12-27",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
    "chain": "Moe's",
    "kind": "fast",
    "near": true,
@@ -2326,28 +2092,6 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Corner Bakery",
-   "kind": "fast",
-   "near": true,
-   "link": "https://cornerbakerycafe.com/",
-   "offers": [
-    {
-     "text": "$8.99 Choose 2 Through Dec. 31",
-     "start": null,
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Corner Bakery's Choose 2 meal is $8.99 through Dec. 31, plus holiday bakery trays and $5 off when you join Rewards!",
-     "app_only": true,
-     "score": 33,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/corner-bakery-coupon/",
-     "posted": "2026-12-09",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
    "chain": "Carl's Jr.",
    "kind": "fast",
    "near": false,
@@ -2364,6 +2108,86 @@ window.DEALS = {
      "score": 32,
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/carls-jr-coupons-promo-codes/",
+     "posted": "2026-12-26",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Little Caesars",
+   "kind": "fast",
+   "near": true,
+   "link": "https://littlecaesars.com/en-us/",
+   "offers": [
+    {
+     "text": "$6.99 Cheesy Garlic Pepperoni",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Little Caesars still has its $6.99 Cheesy Garlic Pepperoni pizza, plus $5 off a $30 order, 20% off delivery orders of…",
+     "app_only": false,
+     "score": 28,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/little-caesars-pizza-coupons-deals/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    },
+    {
+     "text": "$5 Off $30",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Little Caesars still has its $6.99 Cheesy Garlic Pepperoni pizza, plus $5 off a $30 order, 20% off delivery orders of…",
+     "app_only": false,
+     "score": 20,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/little-caesars-pizza-coupons-deals/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "McDonald's",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.mcdonalds.com/us/en-us/deals.html",
+   "offers": [
+    {
+     "text": "$8 Big Mac Or 10-Piece McNuggets Meal",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "McDonald's has an $8 Big Mac or 10-piece McNuggets Meal for a limited time, plus free medium fries with a $1 purchase…",
+     "app_only": false,
+     "score": 28,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/mcdonalds-dollar-menu/",
+     "posted": "2026-12-31",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Burger King",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.bk.com/offers",
+   "offers": [
+    {
+     "text": "$8.99 Whopper Meal",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Burger King's Snoopy's Holiday Hangout game has free food daily through Dec. 31, plus $8.99 Whopper Meals, a BOGO…",
+     "app_only": false,
+     "score": 28,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/burgerking-menu/",
      "posted": "2026-12-26",
      "unconfirmed": false
     }
@@ -2392,27 +2216,106 @@ window.DEALS = {
    ]
   },
   {
-   "chain": "Krispy Kreme",
-   "kind": "fast",
+   "chain": "Kona Grill",
+   "kind": "sit",
    "near": true,
-   "link": "https://www.krispykreme.com/offers",
+   "link": null,
    "offers": [
     {
-     "text": "2 Dozen Doughnuts For $20.27 Through Jan. 1",
+     "text": "$24 All-You-Can-Eat Brunch",
      "start": null,
-     "end": "2027-01-01",
-     "weekdays": [],
+     "end": null,
+     "weekdays": [
+      4
+     ],
      "code": null,
-     "detail": "Krispy Kreme has two dozen doughnuts for $20.27 through Jan. 1, plus a new Biscoff cinnamon roll and a $5 bonus with…",
+     "detail": "Kona Grill has a $24 all-you-can-eat brunch on Fridays, Saturdays and Sundays until 3 p.m., plus $3, $6 and $9 Happy…",
      "app_only": false,
      "score": 25,
      "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/krispy-kreme-donuts-special/",
-     "posted": "2026-12-30",
-     "unconfirmed": false,
-     "also": [
-      "Hip2Save"
-     ]
+     "url": "https://www.eatdrinkdeals.com/kona-grill-specials-deals/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    },
+    {
+     "text": "Happy Hour",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "Kona Grill has a $24 all-you-can-eat brunch on Fridays, Saturdays and Sundays until 3 p.m., plus $3, $6 and $9 Happy…",
+     "app_only": false,
+     "score": 20,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/kona-grill-specials-deals/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Zaxby's",
+   "kind": "fast",
+   "near": true,
+   "link": "https://www.zaxbys.com/",
+   "offers": [
+    {
+     "text": "$5 Off Or $12 Off Zax Packz Through Jan. 3",
+     "start": null,
+     "end": "2027-01-03",
+     "weekdays": [],
+     "code": null,
+     "detail": "Zaxby's has $5 off one Zax Packz or $12 off two for Zax Rewardz members through Jan. 3, plus 20 wings for $20 and 30…",
+     "app_only": true,
+     "score": 25,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/zaxbys-specials-deals/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Rubio's",
+   "kind": "fast",
+   "near": false,
+   "link": "https://rubios.com/",
+   "offers": [
+    {
+     "text": "2 Entrees For $20 Through Jan. 1",
+     "start": null,
+     "end": "2027-01-01",
+     "weekdays": [],
+     "code": "NEWYR",
+     "detail": "Rubio's has two entrees for $20 through Jan. 1 with code NEWYR, plus $2.50 Fish Taco Tuesdays and 5 Under $10 meals!",
+     "app_only": false,
+     "score": 25,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/rubios-coupons/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
+   "chain": "Bad Daddy's",
+   "kind": "fast",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "$17 Green Chile Burger In January",
+     "start": "2027-01-01",
+     "end": "2027-01-31",
+     "weekdays": [],
+     "code": null,
+     "detail": "Bad Daddy's Burger Bar has a $17 Mile High Green Chile Burger with a side for January only, plus Party Packs from about…",
+     "app_only": false,
+     "score": 25,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/big-daddys-burger-bar-coupons/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
     }
    ]
   },
@@ -2448,28 +2351,6 @@ window.DEALS = {
      "source": "EatDrinkDeals",
      "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/",
      "posted": "2026-12-30",
-     "unconfirmed": false
-    }
-   ]
-  },
-  {
-   "chain": "Dave & Buster's",
-   "kind": "sit",
-   "near": true,
-   "link": "https://www.daveandbusters.com/us/en/home",
-   "offers": [
-    {
-     "text": "New Year's Eve Party Tickets From $29.99",
-     "start": "2026-12-31",
-     "end": "2026-12-31",
-     "weekdays": [],
-     "code": null,
-     "detail": "Dave & Buster's has New Year's Eve parties with food and unlimited games from $29.99, plus half-price games on Sundays…",
-     "app_only": false,
-     "score": 25,
-     "source": "EatDrinkDeals",
-     "url": "https://www.eatdrinkdeals.com/specials-dave-busters/",
-     "posted": "2026-12-27",
      "unconfirmed": false
     }
    ]
@@ -2579,6 +2460,28 @@ window.DEALS = {
    ]
   },
   {
+   "chain": "Greene Turtle",
+   "kind": "sit",
+   "near": true,
+   "link": null,
+   "offers": [
+    {
+     "text": "$19.99 All You Can Eat Wings",
+     "start": null,
+     "end": null,
+     "weekdays": [],
+     "code": null,
+     "detail": "The Greene Turtle has $19.99 All You Can Eat Wings and $3 Coors Banquet talls and Fireball shots all day, every day…",
+     "app_only": false,
+     "score": 20,
+     "source": "EatDrinkDeals",
+     "url": "https://www.eatdrinkdeals.com/greene-turtle-specials-deals/",
+     "posted": "2027-01-01",
+     "unconfirmed": false
+    }
+   ]
+  },
+  {
    "chain": "Uber Eats",
    "kind": "delivery",
    "near": true,
@@ -2587,15 +2490,15 @@ window.DEALS = {
     {
      "text": "$10 off $20+ first order",
      "start": null,
-     "end": "2026-12-31",
+     "end": "2027-01-31",
      "weekdays": [],
-     "code": "eats15us1226",
-     "detail": "New Uber Eats customers can apply the promo code \"eats15us1226\" to save $10 on your first order of $20 or more throughout December 2026. Note that some exclusions may apply and this coupon has a limited number of 9,000 uses, so don't wait too long to use it. This offer is valid from December 1, 2026 through December 31, 2026.",
+     "code": "useats127",
+     "detail": "New Uber Eats customers can apply the promo code \"useats127\" to save $10 on your first order of $20 or more throughout January 2027. Note that some exclusions may apply and this coupon has a limited number of 9,000 uses, so don't wait too long to use it. This offer is valid from January 1, 2027 through January 31, 2027.",
      "app_only": false,
      "score": 10,
      "source": "DealNews",
-     "url": "https://www.dealnews.com/Uber-Eats-December-2026-Promo-Code-for-10-off-20-first-order/22465022.html?iref=rss-c377",
-     "posted": "2026-12-04",
+     "url": "https://www.dealnews.com/Uber-Eats-January-2027-Promo-Code-for-10-off-20-first-order/22556788.html?iref=rss-c377",
+     "posted": "2027-01-01",
      "unconfirmed": false
     }
    ]
